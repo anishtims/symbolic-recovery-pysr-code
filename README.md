@@ -188,8 +188,7 @@ samples. The noise sweep uses the same scheme at `X_max = 0.5`.
 ## Checking the numbers
 
 `python verify_paper_numbers.py` and `python verify_newlaws_numbers.py` recompute the numerical results
-from the saved tables and print PASS or CHECK for each. The committed outputs in `results/` show 281 and
-67 PASS, respectively.
+from the saved tables and print PASS or CHECK for each. The committed outputs in results/ show 340 and 67 PASS.
 
 ## Author
 
