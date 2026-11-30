@@ -1,0 +1,38 @@
+LAW velocity: f = (u-0.9)/(1-0.9u)   competitor (declared) a+b*u   stage pilot
+
+=== 1-2. Search and selection: runs (family count, exact count in parentheses) ===
+condition       n    D_comp     R2 | in hof     score    accur.   tau=1.1  tau=1.25   tau=1.5   tau=2.0   tau=3.0   tau=5.0
+A               1     299.4  0.937 |      0     0 (0)     0 (0)     0 (0)     0 (0)     0 (0)     0 (0)     0 (0)     0 (0)
+B               1      74.8  0.937 |      1     0 (0)     0 (0)     1 (0)     1 (0)     1 (0)     1 (0)     0 (0)     0 (0)
+C               1     481.7  0.871 |      1     0 (0)     0 (0)     1 (0)     1 (0)     0 (0)     0 (0)     0 (0)     0 (0)
+
+=== 3. Oracle on the same datasets, Monte Carlo accuracy, and the likelihood-ratio prediction ===
+condition       oracle BIC picks law  MC P(law)  MC P(comp.)  LR prediction  MC P(exact)  param SD
+A                          1 of 1        1.000       0.000         1.000       1.000   0.0005
+B                          1 of 1        0.995       0.000         1.000       1.000   0.0009
+C                          1 of 1        1.000       0.000         1.000       1.000   0.0007
+
+=== 4. Pre-registered prediction of the score rule vs what happened ===
+(prediction assumes hall-of-fame complexities (1, 5, 9); see laws.py)
+condition        predicted   score rule returned law   median score-pick complexity
+A               competitor              0 of 1                                  7.0
+B               competitor              0 of 1                                  5.0
+C                      law              0 of 1                                  7.0
+(a mismatch is a finding, not an error: report it, and check the actual complexities in the hall of fame)
+
+=== 5. Displacement test: runs WITHOUT the law in the hall of fame ===
+1 of 3 runs lack the law; in 0 of them an expression of complexity <= 9 fits at least as well as the best-fitting one-parameter law (so the law could not be stored)
+gap (% by which the best law fit is worse): median -2.69, min -2.69, max -2.69
+!! 1 runs where the law's best fit is BETTER than every small stored expression: these are candidate SEARCH misses (check with more iterations): A/rep0
+slot class counts: Structural Failure 1
+per condition (absent runs / runs): A 1/1, B 0/1, C 0/1
+
+=== 6. Exact-constant agreement: PySR (default rule, tau=1.5) vs least squares (one-parameter law) ===
+A              PySR exact   0  least-squares exact   1  same on 0 of 1 datasets
+B              PySR exact   0  least-squares exact   1  same on 0 of 1 datasets
+C              PySR exact   0  least-squares exact   1  same on 0 of 1 datasets
+
+=== 7. Training loss of the picks, in units of sigma^2 (medians) ===
+A              score pick   1.47   default pick   1.02   lowest loss   0.98
+B              score pick   2.31   default pick   0.99   lowest loss   0.98
+C              score pick   1.72   default pick   1.30   lowest loss   0.98

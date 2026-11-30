@@ -1,0 +1,79 @@
+
+=== Design: divergence D between each law and its declared competitor ===
+PASS     hill2 A: D (x_max=0.7, sigma=0.01) | paper: 438.6 | recomputed: 438.59622
+PASS     hill2 B: D (x_max=1.0, sigma=0.02) | paper: 160.5 | recomputed: 160.47066
+PASS     hill2 C: D (x_max=1.5, sigma=0.02) | paper: 126.4 | recomputed: 126.36648
+PASS     velocity A: D (x_max=0.7, sigma=0.01) | paper: 299.4 | recomputed: 299.35691
+PASS     velocity B: D (x_max=0.7, sigma=0.02) | paper: 74.8 | recomputed: 74.83923
+PASS     velocity C: D (x_max=0.85, sigma=0.02) | paper: 481.7 | recomputed: 481.72352
+
+=== Hill equation (500 iterations) ===
+PASS     runs | paper: 30 | recomputed: 30
+PASS     law in hall of fame (A,B,C) | paper: 10,10,10 | recomputed: 10,10,10
+PASS     law at complexity 7 in all 30 runs | paper: 30 | recomputed: 30
+PASS     score rule returns the law (A,B,C) | paper: 0,0,0 | recomputed: 0,0,0
+PASS     score pick has complexity 3 in all 30 runs | paper: 30 | recomputed: 30
+PASS     minimum-loss rule returns the law (total) | paper: 0 | recomputed: 0
+PASS     default rule returns the law (A,B,C) | paper: 10,10,10 | recomputed: 10,10,10
+PASS     default rule exact (A,B,C) | paper: 7,4,5 | recomputed: 7,4,5
+PASS     default rule family total at tau=1.1 | paper: 28 | recomputed: 28
+PASS     default rule family total at tau=1.25 | paper: 30 | recomputed: 30
+PASS     default rule family total at tau=1.5 | paper: 30 | recomputed: 30
+PASS     default rule family total at tau=2.0 | paper: 25 | recomputed: 25
+PASS     default rule family total at tau=3.0 | paper: 15 | recomputed: 15
+PASS     default rule family total at tau=5.0 | paper: 4 | recomputed: 4
+PASS     tau=2 in condition B | paper: 5 | recomputed: 5
+PASS     median training loss / sigma^2, score pick (A,B,C) | paper: 9.82,4.17,3.52 | recomputed: 9.82,4.17,3.52
+PASS     median training loss / sigma^2, default pick (A,B,C) | paper: 0.96,0.95,0.94 | recomputed: 0.96,0.95,0.94
+PASS     oracle BIC picks the law on the 30 datasets | paper: 30 | recomputed: 30
+PASS     oracle Monte Carlo P(law) (A,B,C) | paper: 1.000,1.000,1.000 | recomputed: 1.000,1.000,1.000
+PASS     PySR vs one-parameter least squares: same exact classification (of 30) | paper: 30 | recomputed: 30
+PASS     PySR vs least squares exact count (total of 7+4+5) | paper: 16 | recomputed: 16
+
+=== Velocity law (1500 iterations) ===
+PASS     runs | paper: 30 | recomputed: 30
+PASS     law in hall of fame (A,B,C) | paper: 10,9,10 | recomputed: 10,9,10
+PASS     law first stored at complexity 7 (of 30) | paper: 24 | recomputed: 24
+PASS     law first stored at complexity 9 (of 30) | paper: 5 | recomputed: 5
+PASS     law absent (of 30) | paper: 1 | recomputed: 1
+PASS     score rule returns the law (A,B,C) | paper: 10,2,7 | recomputed: 10,2,7
+PASS     score rule exact (A,B,C) | paper: 3,1,1 | recomputed: 3,1,1
+PASS     condition B: score rule returns the affine row (complexity 5) | paper: 8 | recomputed: 8
+PASS     condition C: score rule returns a cubic | paper: 3 | recomputed: 3
+PASS     default rule returns the law (A,B,C) | paper: 10,7,9 | recomputed: 10,7,9
+PASS     default rule exact (A,B,C) | paper: 3,1,3 | recomputed: 3,1,3
+PASS     runs where the default rule fails | paper: B3,B5,B6,C9 | recomputed: B3,B5,B6,C9
+PASS     median training loss / sigma^2, score pick (A,B,C) | paper: 0.95,2.13,1.06 | recomputed: 0.95,2.13,1.06
+PASS     median training loss / sigma^2, default pick (A,B,C) | paper: 0.95,0.93,0.96 | recomputed: 0.95,0.93,0.96
+PASS     B3: stored complexity-7 loss above the best fit of the law (%) | paper: 9.1 | recomputed: 9.1036
+PASS     B3: the stored complexity-7 expression is a quadratic | paper: True | recomputed: True
+PASS     B6: stored complexity-7 loss above the best fit of the law (%) | paper: 0.5 | recomputed: 0.49481
+PASS     B6: the stored complexity-7 expression is a quadratic | paper: True | recomputed: True
+PASS     B5: law absent and a stored quadratic is below the best law fit by (%) | paper: 3.96 | recomputed: 3.95854
+PASS     C9: stored cubic loss / lowest loss | paper: 1.42 | recomputed: 1.42373
+PASS     oracle BIC picks the law on the 30 datasets | paper: 30 | recomputed: 30
+PASS     oracle Monte Carlo P(law) (A,B,C) | paper: 1.000,0.993,1.000 | recomputed: 1.000,0.993,1.000
+PASS     free-coefficient least squares exact (A,B,C) | paper: 4,2,7 | recomputed: 4,2,7
+PASS     PySR vs free-coefficient least squares: same classification (A,B,C) | paper: 7,7,6 | recomputed: 7,7,6
+PASS     PySR vs free-coefficient least squares: same classification (total) | paper: 20 | recomputed: 20
+PASS     one-parameter structure: Monte Carlo P(exact) (A,B,C) | paper: 1.000,1.000,1.000 | recomputed: 1.000,1.000,1.000
+PASS     condition A: law's score exceeds the affine row's (runs with the law stored) | paper: 10 of 10 | recomputed: 10 of 10
+PASS     condition B: law's score exceeds the affine row's (runs with the law stored) | paper: 2 of 9 | recomputed: 2 of 9
+
+=== Velocity law, condition A at 500 iterations (budget check) ===
+PASS     runs | paper: 10 | recomputed: 10
+PASS     law in hall of fame | paper: 9 | recomputed: 9
+PASS     score rule returns the law | paper: 5 | recomputed: 5
+PASS     default rule returns the law | paper: 6 | recomputed: 6
+PASS     absent runs | paper: 1 | recomputed: 1
+PASS     stored expressions of at most 7 nodes: loss / best fit of the law | paper: 1.48 | recomputed: 1.4756
+
+=== Predictions on file ===
+PASS     hill2: original score-rule predictions (A,B,C) | paper: competitor,competitor,law | recomputed: competitor,competitor,law
+PASS     velocity: original score-rule predictions (A,B,C) | paper: competitor,competitor,law | recomputed: competitor,competitor,law
+PASS     hill2: post hoc two-row criterion vs observed majority (A,B,C) | paper: competitor,competitor,competitor | recomputed: competitor,competitor,competitor
+PASS     velocity: post hoc two-row criterion vs observed majority (A,B,C) | paper: law,competitor,law | recomputed: law,competitor,law
+PASS     hill2 revised: predicted score-rule pick complexity (A,B,C) | paper: 3,3,3 | recomputed: 3,3,3
+PASS     hill2 revised: predicted default-rule pick complexity (A,B,C) | paper: 7,7,7 | recomputed: 7,7,7
+
+SUMMARY: 67 PASS, 0 CHECK/ERROR, 0 SKIPPED

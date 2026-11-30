@@ -1,0 +1,4 @@
+condition,x_max,sigma,N,replicate,D_KL,expression,taxonomy_class,taxonomy_name,runtime
+Condition A (Info-Limited),0.5,0.01,100,0,1.0266277944638647,0.73831135*x0,5,Structural Failure,1447.447571516037
+Condition B (Transition),1.0,0.02,100,0,5.032842324931999,0.5874971*x0,5,Structural Failure,1543.7826130390167
+Condition C (Info-Rich),2.0,0.05,100,0,8.905608216809073,x0/(x0 + 0.96714824),2,Structural,1481.6353917121887

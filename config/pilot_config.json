@@ -1,0 +1,27 @@
+{
+    "pysr_settings": {
+        "niterations": 5000,
+        "maxsize": 15
+    },
+    "replicates": 1,
+    "conditions": [
+        {
+            "name": "Condition A (Info-Limited)",
+            "N": 100,
+            "x_max": 0.50,
+            "sigma": 0.01
+        },
+        {
+            "name": "Condition B (Transition)",
+            "N": 100,
+            "x_max": 1.00,
+            "sigma": 0.02
+        },
+        {
+            "name": "Condition C (Info-Rich)",
+            "N": 100,
+            "x_max": 2.00,
+            "sigma": 0.05
+        }
+    ]
+}

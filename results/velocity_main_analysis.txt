@@ -1,0 +1,40 @@
+LAW velocity: f = (u-0.9)/(1-0.9u)   competitor (declared) a+b*u   stage main
+
+=== 1-2. Search and selection: runs (family count, exact count in parentheses) ===
+condition       n    D_comp     R2 | in hof     score    accur.   tau=1.1  tau=1.25   tau=1.5   tau=2.0   tau=3.0   tau=5.0
+A              10     299.4  0.937 |     10    10 (3)     1 (1)     9 (3)    10 (3)    10 (3)    10 (3)    10 (3)    10 (3)
+B              10      74.8  0.937 |      9     2 (1)     0 (0)     6 (1)     7 (1)     7 (1)     7 (1)     3 (1)     2 (1)
+C              10     481.7  0.871 |     10     7 (1)     1 (1)     9 (4)    10 (5)     9 (3)     7 (1)     7 (1)     7 (1)
+
+=== 3. Oracle on the same datasets, Monte Carlo accuracy, and the likelihood-ratio prediction ===
+condition       oracle BIC picks law  MC P(law)  MC P(comp.)  LR prediction  MC P(exact)  param SD
+A                         10 of 10       1.000       0.000         1.000       1.000   0.0005
+B                         10 of 10       0.993       0.000         1.000       1.000   0.0009
+C                         10 of 10       1.000       0.000         1.000       1.000   0.0007
+
+=== 4. Score-rule predictions vs what happened ===
+(a) ORIGINAL prediction (results/predictions_<law>.csv, made before the pilot; assumed rows at complexities (1, 5, 7))
+(b) REVISED prediction (made after the pilot, before the main runs; hill2 only), using the rows PySR stored in the pilot
+condition         original           revised: score pick    revised: default |   observed: score pick (median cx)   score returned law
+A               competitor                           n/a                 n/a |                                7.0             10 of 10 
+B               competitor                           n/a                 n/a |                                5.0              2 of 10 
+C                      law                           n/a                 n/a |                                7.0              7 of 10 
+(a mismatch is a finding, not an error: report it as it is)
+
+=== 5. Displacement test: runs WITHOUT the law in the hall of fame ===
+1 of 30 runs lack the law; in 1 of them an expression of complexity <= 7 fits at least as well as the best-fitting one-parameter law (so the law could not be stored)
+gap (% by which the best law fit is worse): median 3.96, min 3.96, max 3.96
+slot class counts: Structural Failure 1
+per condition (absent runs / runs): A 0/10, B 1/10, C 0/10
+
+=== 6. Exact-constant agreement: PySR (default rule, tau=1.5) vs least squares ===
+Compare PySR with the least-squares fit that has the same number of free constants as PySR's selected expression:
+one-parameter law if PySR's expression has 1 constant (hill2), free-coefficient law if it has as many as the template (velocity: 3).
+A              PySR exact   3 (selected expressions have 3 constants) | LS one-parameter exact  10 (same on 3 of 10) | LS free-coefficient exact   4 (same on 7 of 10)
+B              PySR exact   1 (selected expressions have 3 constants) | LS one-parameter exact  10 (same on 1 of 10) | LS free-coefficient exact   2 (same on 7 of 10)
+C              PySR exact   3 (selected expressions have 3 constants) | LS one-parameter exact  10 (same on 3 of 10) | LS free-coefficient exact   7 (same on 6 of 10)
+
+=== 7. Training loss of the picks, in units of sigma^2 (medians) ===
+A              score pick   0.95   default pick   0.95   lowest loss   0.92
+B              score pick   2.13   default pick   0.93   lowest loss   0.91
+C              score pick   1.06   default pick   0.96   lowest loss   0.93

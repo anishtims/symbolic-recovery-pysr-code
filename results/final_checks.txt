@@ -1,0 +1,142 @@
+==============================================================================
+A. PySR vs MLP (paired, n = 10 per condition)
+==============================================================================
+       cond metric  PySR_default_med  MLP_cvalpha_med  PySR_wins  p_exact  PySR_score_med  MLP_fixed_med  PySR_score_wins  p_holm(6)
+Condition A interp          1.01e-06          3.7e-06         10  0.00195         0.00026       5.13e-06                0     0.0117
+Condition A extrap          2.18e-06           0.0209         10  0.00195           0.501         0.0334                0     0.0117
+Condition B interp          4.42e-06         1.54e-05         10  0.00195         0.00181       6.96e-05                0     0.0117
+Condition B extrap          3.31e-06           0.0183         10  0.00195            1.83         0.0647                0     0.0117
+Condition C interp          2.18e-05         9.96e-05         10  0.00195        2.18e-05        0.00818               10     0.0117
+Condition C extrap          5.83e-06           0.0148         10  0.00195        5.83e-06          0.119               10     0.0117
+
+==============================================================================
+B. MLP fit quality: median training MSE / sigma^2
+==============================================================================
+                            fixed_alpha_1e-4  cv_alpha
+condition                                             
+Condition A (Info-Limited)             0.853     0.901
+Condition B (Transition)               0.823     0.900
+Condition C (Info-Rich)                0.282     0.914
+chosen alpha (counts):
+ alpha                       0.001  0.010  0.100  1.000
+condition                                             
+Condition A (Info-Limited)      0      3      7      0
+Condition B (Transition)        1      2      7      0
+Condition C (Info-Rich)         0      0      9      1
+all converged (fixed rerun / cv refit): True True
+
+==============================================================================
+C. Main hall of fame: training MSE / sigma^2 and score-rule mechanism
+==============================================================================
+                            score_over_s2  best_over_s2
+condition                                              
+Condition A (Info-Limited)           3.55          0.94
+Condition B (Transition)             5.46          0.94
+Condition C (Info-Rich)              0.94          0.94
+                            score_c3  score_c5   L1/L3  L3/L5
+condition                                                    
+Condition A (Info-Limited)     1.437     0.698  17.700  4.036
+Condition B (Transition)       1.124     0.911   9.476  6.183
+Condition C (Info-Rich)        0.577     0.794   3.172  4.892
+replicates where score(c5) > score(c3): {'Condition A (Info-Limited)': 0, 'Condition B (Transition)': 0, 'Condition C (Info-Rich)': 10}
+rational in hall of fame: {'Condition A (Info-Limited)': 10, 'Condition B (Transition)': 10, 'Condition C (Info-Rich)': 10}
+
+==============================================================================
+D. Oracle on the 30 main datasets; PySR(default) vs OLS
+==============================================================================
+oracle BIC picks rational (of 10): {'Condition A (Info-Limited)': 10, 'Condition B (Transition)': 10, 'Condition C (Info-Rich)': 10}
+                            pysr_exact  ols_exact  same_class
+condition                                                    
+Condition A (Info-Limited)           9          9          10
+Condition B (Transition)             5          5          10
+Condition C (Info-Rich)              4          4          10
+total: pysr_default_exact 18  ols_exact 18  same_class 30 of 30
+|b_PySR(default) - b_OLS|, max per condition: {'Condition A (Info-Limited)': '1.83e-05', 'Condition B (Transition)': '1.60e-05', 'Condition C (Info-Rich)': '1.36e-05'}
+                 condition  n_datasets  P_rational_by_BIC  P_rational_by_AIC  b_hat_mean  b_hat_sd  P_exact_within_1pct
+Condition A (Info-Limited)        1000              0.964              0.855      1.0002    0.0063                0.881
+  Condition B (Transition)        1000              0.985              0.956      0.9994    0.0101                0.670
+   Condition C (Info-Rich)        1000              0.994              0.987      0.9998    0.0223                0.354
+
+==============================================================================
+E. Simple-vs-simple error from D_KL vs oracle error (1 - P_rational_BIC)
+==============================================================================
+     D_KL  Phi(-sqrt(D/2))  oracle_error_BIC
+A  1.0266           0.2369             0.036
+B  5.0328           0.0563             0.015
+C  8.9056           0.0174             0.006
+ sigma  dkl_quadratic  Phi(-sqrt(D/2))  P_rational_BIC  P_linear_BIC
+  0.01          1.027            0.237           0.973         0.000
+  0.02          0.257            0.360           0.977         0.000
+  0.03          0.114            0.406           0.970         0.000
+  0.05          0.041            0.443           0.943         0.033
+  0.07          0.021            0.459           0.870         0.120
+  0.10          0.010            0.471           0.723         0.267
+  0.15          0.005            0.481           0.673         0.303
+  0.20          0.003            0.486           0.657         0.327
+  0.30          0.001            0.490           0.580         0.400
+  0.40          0.001            0.493           0.573         0.420
+  0.60          0.000            0.495           0.537         0.443
+
+==============================================================================
+F. Sweep: runs WITHOUT the rational form in the hall of fame -- did the search miss it?
+==============================================================================
+       n_without_rational  search_missed_better_expr
+sigma                                               
+0.05                    7                          0
+0.10                   11                          0
+0.20                   16                          0
+0.40                   19                          0
+total runs without rational: 53 ; search misses: 0
+
+==============================================================================
+G. Oracle P(rational by BIC) with intercept models added (300 datasets / setting)
+==============================================================================
+setting  x_max  sigma  P_rational_original  P_rational_with_intercepts
+      A    0.5   0.01                0.950                       0.950
+      B    1.0   0.02                0.990                       0.983
+      C    2.0   0.05                1.000                       0.993
+  sweep    0.5   0.05                0.943                       0.913
+  sweep    0.5   0.10                0.803                       0.793
+  sweep    0.5   0.20                0.647                       0.640
+  sweep    0.5   0.40                0.607                       0.593
+
+==============================================================================
+H. Best straight line as competitor (analytic) and score-rule condition
+==============================================================================
+cond  slope     D_L  var_explained  L3^2/(L1*L5)
+   A  0.731 128.170          0.972         0.199
+   B  0.579 223.517          0.909         0.600
+   C  0.412 168.362          0.734         1.398
+ sigma     D_L   Phi  P_rational_BIC    gap
+  0.01 128.170 1.000           0.973 -0.027
+  0.02  32.042 1.000           0.977 -0.023
+  0.03  14.241 0.996           0.970 -0.026
+  0.05   5.127 0.945           0.943 -0.002
+  0.07   2.616 0.874           0.870 -0.004
+  0.10   1.282 0.788           0.723 -0.065
+  0.15   0.570 0.703           0.673 -0.030
+  0.20   0.320 0.656           0.657  0.001
+  0.30   0.142 0.605           0.580 -0.025
+  0.40   0.080 0.579           0.573 -0.006
+  0.60   0.036 0.553           0.537 -0.016
+max |gap| = 0.065
+sigma where D_L = 5.411 (X_max = 0.5): 0.0487
+sigma=0.02: median min loss / sigma^2 = 0.870 ; median line loss / sigma^2 = 1.593 ; ratio = 1.83
+
+==============================================================================
+I. Sweep classification counts, exactness sets, first MLP run vs rerun
+==============================================================================
+default-rule pick class by sigma:
+ best_class  Exact Symbolic  Observational  Structural  Structural Failure
+sigma                                                                    
+0.02                    11              0           9                   0
+0.05                     0              8           0                  12
+0.10                     0             19           0                   1
+0.20                     0             18           0                   2
+0.40                     0              6           0                  14
+oracle AIC picks rational (of 30 main datasets): 28
+sigma=0.02: default-rule Exact set == oracle exact set: True 11 11
+MLP fits changed by the rerun, by condition: {'Condition A (Info-Limited)': 1, 'Condition B (Transition)': 1, 'Condition C (Info-Rich)': 7}
+Condition A median interp first 5.13e-06 -> rerun 5.13e-06 ; extrap 0.0334 -> 0.0334 ; train/sigma2 0.853 -> 0.853
+Condition B median interp first 6.96e-05 -> rerun 6.96e-05 ; extrap 0.0647 -> 0.0647 ; train/sigma2 0.823 -> 0.823
+Condition C median interp first 0.00885 -> rerun 0.00818 ; extrap 0.186 -> 0.119 ; train/sigma2 0.458 -> 0.282

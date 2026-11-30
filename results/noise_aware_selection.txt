@@ -1,0 +1,67 @@
+Noise-aware selection rules on the saved hall-of-fame tables (exploratory, rules fixed in advance)
+N = 100, Z = 1.645, noise-floor threshold = 1.233 sigma^2
+
+Runs whose selected expression is in the law family (law in hall of fame = ceiling for any rule):
+
+          set  condition  runs  law_in_hof  score  best  bic_hof  nf_known  bic_known  nf_est
+ x/(1+x) main          A    10          10      0    10        7        10          7      10
+ x/(1+x) main          B    10          10      0    10        9        10          9      10
+ x/(1+x) main          C    10          10     10    10        8        10          8      10
+x/(1+x) sweep sigma=0.02    20          20      0    20       14        20         14      20
+x/(1+x) sweep sigma=0.05    20          13      0     0       10         1         10       1
+x/(1+x) sweep  sigma=0.1    20           9      0     0        4         0          5       0
+x/(1+x) sweep  sigma=0.2    20           4      0     0        2         0          2       0
+x/(1+x) sweep  sigma=0.4    20           1      0     0        0         0          0       0
+        hill2          A    10          10      0    10        9        10          9      10
+        hill2          B    10          10      0    10        7         9          7      10
+        hill2          C    10          10      0    10        9        10          9      10
+     velocity          A    10          10     10    10        7        10          7      10
+     velocity          B    10           9      2     7        3         7          3       7
+     velocity          C    10          10      7     9        8        10          8      10
+
+Totals:
+               runs  law_in_hof  score  best  bic_hof  nf_known  bic_known  nf_est
+set                                                                               
+x/(1+x) main     30          30     10    30       24        30         24      30
+x/(1+x) sweep   100          47      0    20       30        21         31      21
+hill2            30          30      0    30       25        29         25      30
+velocity         30          29     19    26       18        27         18      27
+
+Sensitivity to a misspecified sigma (factor applied to the true sigma):
+
+          set  condition  law_in_hof  nf_known  bic_known  nf_known_x0.8  bic_known_x0.8  nf_known_x1.2  bic_known_x1.2
+ x/(1+x) main          A          10        10          7              2               5             10              10
+ x/(1+x) main          B          10        10          9              2               3             10              10
+ x/(1+x) main          C          10        10          8              2               4             10              10
+x/(1+x) sweep sigma=0.02          20        20         14              2               8              5              20
+x/(1+x) sweep sigma=0.05          13         1         10              2               9              0              11
+x/(1+x) sweep  sigma=0.1           9         0          5              0               2              0               5
+x/(1+x) sweep  sigma=0.2           4         0          2              0               1              0               2
+x/(1+x) sweep  sigma=0.4           1         0          0              0               0              0               1
+        hill2          A          10        10          9              2               7             10              10
+        hill2          B          10         9          7              2               6              5               9
+        hill2          C          10        10          9              2               3              8              10
+     velocity          A          10        10          7              4               7             10               8
+     velocity          B           9         7          3              3               3              7               4
+     velocity          C          10        10          8              3               7              7               9
+
+Runs where the law IS in the hall of fame: recovered by each rule / runs
+  x/(1+x) main    score 10/30  best 30/30  bic_hof 24/30  nf_known 30/30  bic_known 24/30  nf_est 30/30
+  x/(1+x) sweep   score 0/47  best 20/47  bic_hof 30/47  nf_known 21/47  bic_known 31/47  nf_est 21/47
+  hill2           score 0/30  best 30/30  bic_hof 25/30  nf_known 29/30  bic_known 25/30  nf_est 30/30
+  velocity        score 19/29  best 26/29  bic_hof 18/29  nf_known 27/29  bic_known 18/29  nf_est 27/29
+
+When a rule misses although the law is present, the complexity it picks instead (law complexity in brackets):
+  nf_known: x/(1+x) sweep/sigma=0.05/rep0: 3 [5] Structural Failure, x/(1+x) sweep/sigma=0.05/rep3: 3 [5] Structural Failure, x/(1+x) sweep/sigma=0.05/rep4: 3 [5] Observational, x/(1+x) sweep/sigma=0.05/rep5: 3 [5] Structural Failure, x/(1+x) sweep/sigma=0.05/rep7: 3 [5] Structural Failure, x/(1+x) sweep/sigma=0.05/rep8: 3 [5] Structural Failure, x/(1+x) sweep/sigma=0.05/rep13: 3 [5] Observational, x/(1+x) sweep/sigma=0.05/rep14: 3 [5] Structural Failure, x/(1+x) sweep/sigma=0.05/rep16: 3 [5] Observational, x/(1+x) sweep/sigma=0.05/rep17: 3 [5] Observational, x/(1+x) sweep/sigma=0.05/rep18: 3 [5] Structural Failure, x/(1+x) sweep/sigma=0.05/rep19: 3 [5] Structural Failure, x/(1+x) sweep/sigma=0.1/rep0: 3 [5] Observational, x/(1+x) sweep/sigma=0.1/rep1: 3 [5] Observational, x/(1+x) sweep/sigma=0.1/rep3: 3 [7] Observational, x/(1+x) sweep/sigma=0.1/rep4: 3 [5] Observational, x/(1+x) sweep/sigma=0.1/rep8: 3 [7] Observational, x/(1+x) sweep/sigma=0.1/rep13: 3 [5] Observational, x/(1+x) sweep/sigma=0.1/rep16: 3 [5] Observational, x/(1+x) sweep/sigma=0.1/rep17: 3 [5] Observational, x/(1+x) sweep/sigma=0.1/rep19: 3 [5] Observational, x/(1+x) sweep/sigma=0.2/rep0: 1 [7] Structural Failure, x/(1+x) sweep/sigma=0.2/rep1: 3 [5] Observational, x/(1+x) sweep/sigma=0.2/rep8: 1 [7] Structural Failure, x/(1+x) sweep/sigma=0.2/rep9: 3 [5] Observational, x/(1+x) sweep/sigma=0.4/rep1: 1 [5] Structural Failure, hill2/B/rep7: 5 [7] Structural Failure, velocity/B/rep3: 7 [9] Structural Failure, velocity/B/rep6: 7 [9] Structural Failure
+  bic_known: x/(1+x) main/A/rep0: 15 [5] Structural Failure, x/(1+x) main/A/rep1: 13 [5] Structural Failure, x/(1+x) main/A/rep2: 15 [5] Structural Failure, x/(1+x) main/B/rep1: 11 [5] Structural Failure, x/(1+x) main/C/rep0: 11 [5] Structural Failure, x/(1+x) main/C/rep1: 11 [5] Structural Failure, x/(1+x) sweep/sigma=0.02/rep0: 11 [5] Structural Failure, x/(1+x) sweep/sigma=0.02/rep1: 11 [5] Structural Failure, x/(1+x) sweep/sigma=0.02/rep5: 9 [5] Observational, x/(1+x) sweep/sigma=0.02/rep10: 11 [5] Observational, x/(1+x) sweep/sigma=0.02/rep15: 13 [5] Observational, x/(1+x) sweep/sigma=0.02/rep17: 11 [5] Structural Failure, x/(1+x) sweep/sigma=0.05/rep4: 9 [5] Observational, x/(1+x) sweep/sigma=0.05/rep5: 7 [5] Observational, x/(1+x) sweep/sigma=0.05/rep17: 15 [5] Structural Failure, x/(1+x) sweep/sigma=0.1/rep1: 7 [5] Observational, x/(1+x) sweep/sigma=0.1/rep3: 3 [7] Observational, x/(1+x) sweep/sigma=0.1/rep8: 5 [7] Observational, x/(1+x) sweep/sigma=0.1/rep13: 13 [5] Structural Failure, x/(1+x) sweep/sigma=0.2/rep0: 15 [7] Structural Failure, x/(1+x) sweep/sigma=0.2/rep8: 5 [7] Observational, x/(1+x) sweep/sigma=0.4/rep1: 9 [5] Structural Failure, hill2/A/rep6: 13 [7] Observational, hill2/B/rep0: 13 [7] Structural Failure, hill2/B/rep5: 15 [7] Observational, hill2/B/rep6: 13 [7] Structural Failure, hill2/C/rep1: 13 [7] Structural Failure, velocity/A/rep0: 13 [7] Observational, velocity/A/rep1: 15 [7] Structural Failure, velocity/A/rep5: 13 [7] Structural Failure, velocity/B/rep0: 13 [7] Observational, velocity/B/rep1: 15 [7] Structural Failure, velocity/B/rep3: 13 [9] Observational, velocity/B/rep4: 11 [7] Observational, velocity/B/rep6: 7 [9] Structural Failure, velocity/B/rep8: 11 [7] Observational, velocity/C/rep1: 13 [7] Structural Failure, velocity/C/rep5: 15 [7] Observational
+  nf_est: x/(1+x) sweep/sigma=0.05/rep0: 3 [5] Structural Failure, x/(1+x) sweep/sigma=0.05/rep1: 3 [5] Observational, x/(1+x) sweep/sigma=0.05/rep3: 3 [5] Structural Failure, x/(1+x) sweep/sigma=0.05/rep4: 3 [5] Observational, x/(1+x) sweep/sigma=0.05/rep5: 3 [5] Structural Failure, x/(1+x) sweep/sigma=0.05/rep7: 3 [5] Structural Failure, x/(1+x) sweep/sigma=0.05/rep8: 3 [5] Structural Failure, x/(1+x) sweep/sigma=0.05/rep13: 3 [5] Observational, x/(1+x) sweep/sigma=0.05/rep14: 3 [5] Structural Failure, x/(1+x) sweep/sigma=0.05/rep17: 3 [5] Observational, x/(1+x) sweep/sigma=0.05/rep18: 3 [5] Structural Failure, x/(1+x) sweep/sigma=0.05/rep19: 3 [5] Structural Failure, x/(1+x) sweep/sigma=0.1/rep0: 3 [5] Observational, x/(1+x) sweep/sigma=0.1/rep1: 3 [5] Observational, x/(1+x) sweep/sigma=0.1/rep3: 3 [7] Observational, x/(1+x) sweep/sigma=0.1/rep4: 3 [5] Observational, x/(1+x) sweep/sigma=0.1/rep8: 3 [7] Observational, x/(1+x) sweep/sigma=0.1/rep13: 3 [5] Observational, x/(1+x) sweep/sigma=0.1/rep16: 3 [5] Observational, x/(1+x) sweep/sigma=0.1/rep17: 3 [5] Observational, x/(1+x) sweep/sigma=0.1/rep19: 3 [5] Observational, x/(1+x) sweep/sigma=0.2/rep0: 1 [7] Structural Failure, x/(1+x) sweep/sigma=0.2/rep1: 1 [5] Structural Failure, x/(1+x) sweep/sigma=0.2/rep8: 1 [7] Structural Failure, x/(1+x) sweep/sigma=0.2/rep9: 1 [5] Structural Failure, x/(1+x) sweep/sigma=0.4/rep1: 1 [5] Structural Failure, velocity/B/rep3: 7 [9] Structural Failure, velocity/B/rep6: 7 [9] Structural Failure
+
+Runs WITHOUT the law in the hall of fame (54): class of what each rule returns
+  score      Observational 34, Structural Failure 20
+  best       Observational 34, Structural Failure 20
+  bic_hof    Observational 29, Structural Failure 25
+  nf_known   Structural Failure 33, Observational 21
+  bic_known  Observational 31, Structural Failure 23
+  nf_est     Structural Failure 28, Observational 26
+
+sigma_hat / sigma (nf_est): median 0.953, range 0.791 to 1.100

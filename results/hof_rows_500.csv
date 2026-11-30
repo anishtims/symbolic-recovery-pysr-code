@@ -1,0 +1,235 @@
+niterations,replicate,condition,complexity,loss,score,equation,taxonomy_class,taxonomy_name
+500,0,Condition A (Info-Limited),1,0.006005628,0.0,x0,5,Structural Failure
+500,0,Condition A (Info-Limited),3,0.00039676364,1.3585557852077303,x0 * 0.73831135,5,Structural Failure
+500,0,Condition A (Info-Limited),5,9.916414e-05,0.6932821405731264,x0 / (x0 - -0.991161),1,Exact Symbolic
+500,0,Condition A (Info-Limited),7,9.830769e-05,0.004337101499809193,(-0.855726 / (x0 - -0.9055784)) - -0.9427336,3,Observational
+500,0,Condition A (Info-Limited),9,9.82587e-05,0.0002492287771797212,((x0 / (x0 - -0.8854946)) + -0.002958301) / 1.0735645,3,Observational
+500,0,Condition A (Info-Limited),11,9.0611094e-05,0.04051357028188782,(-9.766036e-6 / (x0 - 0.16082832)) + (x0 / (x0 - -0.991161)),5,Structural Failure
+500,0,Condition A (Info-Limited),13,8.809073e-05,0.014104674908518125,(-9.766036e-6 / (x0 - (-0.9016395 - -1.103301))) + (x0 / (x0 - -0.991161)),5,Structural Failure
+500,0,Condition A (Info-Limited),15,8.7032735e-05,0.00604149690693967,(-9.766036e-6 / ((x0 - (x0 * x0)) - 0.16108036)) + (x0 / (x0 - -0.9909004)),5,Structural Failure
+500,1,Condition A (Info-Limited),1,0.005442502,0.0,x0,5,Structural Failure
+500,1,Condition A (Info-Limited),3,0.0003696568,1.3447095764865578,x0 * 0.73523086,5,Structural Failure
+500,1,Condition A (Info-Limited),5,0.00011830505,0.56965427472966,x0 / (1.0048286 + x0),1,Exact Symbolic
+500,1,Condition A (Info-Limited),7,0.00011824849,0.00023910020994752232,(-0.9484796 / (0.96965677 + x0)) - -0.9771688,3,Observational
+500,1,Condition A (Info-Limited),9,0.00011780441,0.0018812754424768856,(x0 / (x0 + 1.0038966)) - (2.9945506e-5 / x0),5,Structural Failure
+500,1,Condition A (Info-Limited),11,0.0001127861,0.02176630116449616,(-2.9895804e-5 / (x0 - 0.20949835)) + (x0 / (1.0039161 + x0)),5,Structural Failure
+500,1,Condition A (Info-Limited),13,0.00010605513,0.030767025635517076,((-6.744145e-5 / (-0.4002005 + x0)) * x0) + (x0 / (x0 + 1.0025917)),5,Structural Failure
+500,1,Condition A (Info-Limited),15,0.000105541556,0.002427141077673145,(((-6.744145e-5 / (-0.4002005 + x0)) - 0.002702865) * x0) + (x0 / (x0 + 1.0025917)),5,Structural Failure
+500,2,Condition A (Info-Limited),1,0.0052864645,0.0,x0,5,Structural Failure
+500,2,Condition A (Info-Limited),3,0.00032591118,1.3931400373376894,x0 / 1.3543764,5,Structural Failure
+500,2,Condition A (Info-Limited),5,8.0041566e-05,0.7020394077575597,x0 / (0.9998032 + x0),1,Exact Symbolic
+500,2,Condition A (Info-Limited),7,7.8561745e-05,0.009330599310107426,1.1194392 + (-1.319097 / (x0 + 1.183002)),3,Observational
+500,2,Condition A (Info-Limited),9,7.646913e-05,0.013498873070245037,(x0 + (1.6181812e-5 / x0)) / (1.0003206 + x0),5,Structural Failure
+500,2,Condition A (Info-Limited),11,7.57714e-05,0.004583108619230375,(1.6563792e-5 / (x0 + -0.18220875)) + (x0 / (0.998881 + x0)),5,Structural Failure
+500,2,Condition A (Info-Limited),13,7.567892e-05,0.000610629356836535,(1.6563792e-5 / (x0 + -0.18220875)) + (x0 / ((x0 / x0) + x0)),5,Structural Failure
+500,2,Condition A (Info-Limited),15,7.522335e-05,0.0030189829752728446,(1.6563792e-5 / (x0 + (x0 + -0.40369007))) + (x0 / ((x0 / x0) + x0)),5,Structural Failure
+500,3,Condition A (Info-Limited),1,0.006114572,0.0,x0,5,Structural Failure
+500,3,Condition A (Info-Limited),3,0.0003486386,1.4321970991317932,0.7358519 * x0,5,Structural Failure
+500,3,Condition A (Info-Limited),5,0.00010359087,0.6067933285279764,x0 / (0.9912266 + x0),1,Exact Symbolic
+500,3,Condition A (Info-Limited),7,0.000102998754,0.002866153729859926,1.0528272 + (-1.1191219 / (x0 + 1.0633371)),3,Observational
+500,3,Condition A (Info-Limited),9,0.000102837126,0.0007852276931456227,(x0 / (x0 + 0.9912767)) + (1.7799991e-6 / x0),5,Structural Failure
+500,3,Condition A (Info-Limited),11,0.000100005374,0.013961255569323162,(x0 / (x0 + 0.9912767)) - (1.7799991e-6 / (-0.2826856 + x0)),3,Observational
+500,3,Condition A (Info-Limited),13,9.463002e-05,0.027624581337282024,(x0 / (x0 + 0.9912767)) - ((1.7799991e-6 / (-0.46884602 + x0)) / 0.08502227),5,Structural Failure
+500,3,Condition A (Info-Limited),15,9.428749e-05,0.001813121374219563,(x0 / (x0 + 0.9912767)) - (1.7799991e-6 / (((-0.46884602 + x0) * 0.26462883) * 0.26462883)),5,Structural Failure
+500,4,Condition A (Info-Limited),1,0.006965599,0.0,x0,5,Structural Failure
+500,4,Condition A (Info-Limited),3,0.00036148354,1.4792611879465096,x0 / 1.3743359,5,Structural Failure
+500,4,Condition A (Info-Limited),5,8.871288e-05,0.7024057103583641,x0 / (1.0008677 + x0),1,Exact Symbolic
+500,4,Condition A (Info-Limited),7,8.837579e-05,0.0019035119927913755,(x0 / (1.009385 + x0)) + 0.0014828127,3,Observational
+500,4,Condition A (Info-Limited),9,8.837317e-05,1.48232838268506e-05,((x0 / (x0 + 1.015673)) / 0.995976) - -0.0016149506,3,Observational
+500,4,Condition A (Info-Limited),11,8.4302264e-05,0.02357984783828691,(x0 / (x0 + 1.0008677)) + (4.2448963e-5 / (-0.3160542 + x0)),5,Structural Failure
+500,4,Condition A (Info-Limited),13,8.266373e-05,0.009813894219931103,(x0 / (x0 + 1.0008677)) - (0.42569014 * (4.2448963e-5 / (0.26667553 - x0))),5,Structural Failure
+500,4,Condition A (Info-Limited),15,8.253321e-05,0.0007900874384145421,(x0 / (x0 + 1.0008677)) - (((4.2448963e-5 / 0.55639386) / (0.26667553 - x0)) * x0),5,Structural Failure
+500,5,Condition A (Info-Limited),1,0.006095976,0.0,x0,5,Structural Failure
+500,5,Condition A (Info-Limited),3,0.00032257798,1.4695196274469762,x0 / 1.3623815,5,Structural Failure
+500,5,Condition A (Info-Limited),5,0.000100942,0.5808994054951682,x0 / (0.9963368 + x0),1,Exact Symbolic
+500,5,Condition A (Info-Limited),7,9.6514166e-05,0.02242814948396473,((-0.53630793 * x0) - -0.93510723) * x0,3,Observational
+500,5,Condition A (Info-Limited),9,9.462324e-05,0.009893341824901846,(0.7540487 / (x0 + (0.9024681 / x0))) + 0.0048999893,3,Observational
+500,5,Condition A (Info-Limited),11,9.462094e-05,1.2153610219922254e-05,0.004994549 + (0.7575346 / (((0.45264816 / 0.49868014) / x0) + x0)),3,Observational
+500,5,Condition A (Info-Limited),13,9.4553514e-05,0.00035642234683122304,0.08349047 + ((0.3949607 * 1.3729385) / ((0.68060446 / (x0 + -0.09557193)) + x0)),3,Observational
+500,6,Condition A (Info-Limited),1,0.0050353818,0.0,x0,5,Structural Failure
+500,6,Condition A (Info-Limited),3,0.00040656995,1.2582443192842987,x0 / 1.3358554,5,Structural Failure
+500,6,Condition A (Info-Limited),5,8.935464e-05,0.7575714110188786,x0 / (0.9814926 + x0),2,Structural
+500,6,Condition A (Info-Limited),7,8.7803935e-05,0.008753426731305898,(x0 + 0.0030714448) / (x0 + 0.9959596),3,Observational
+500,6,Condition A (Info-Limited),9,8.567136e-05,0.012293868342904152,(x0 * (0.9381617 + (-0.56811166 * x0))) - -0.0049891174,5,Structural Failure
+500,6,Condition A (Info-Limited),11,8.55833e-05,0.0005142050310409903,(x0 / (1.0989954 + (x0 * (0.3774002 + x0)))) - -0.0055473926,5,Structural Failure
+500,6,Condition A (Info-Limited),15,8.5498265e-05,0.0002485218293470299,(x0 * ((-0.5681032 * x0) - -0.9381573)) - ((-0.004514512 * (x0 - -0.004837253)) / x0),5,Structural Failure
+500,7,Condition A (Info-Limited),1,0.007682178,0.0,x0,5,Structural Failure
+500,7,Condition A (Info-Limited),3,0.00031513878,1.5968226332277513,x0 * 0.7231841,5,Structural Failure
+500,7,Condition A (Info-Limited),5,7.234773e-05,0.7357645179524932,x0 / (x0 + 1.0030606),1,Exact Symbolic
+500,7,Condition A (Info-Limited),7,7.168822e-05,0.004578819447495136,(-0.7734766 / (x0 + 0.8541631)) - -0.9014887,3,Observational
+500,7,Condition A (Info-Limited),9,7.1581264e-05,0.0007465373426591521,(x0 / (0.961371 + (x0 / 0.9322651))) - 0.0028051354,3,Observational
+500,7,Condition A (Info-Limited),11,6.944014e-05,0.015184138633359554,(x0 / (1.003796 + x0)) + (-6.392086e-5 / (-0.22956355 + x0)),5,Structural Failure
+500,7,Condition A (Info-Limited),13,6.8535286e-05,0.006558174877095397,(x0 / (1.0030606 + x0)) - (-6.392086e-5 / ((-0.48307163 + x0) / 0.6073737)),5,Structural Failure
+500,7,Condition A (Info-Limited),15,6.749461e-05,0.007650496943300078,(x0 / ((x0 / x0) + x0)) + ((-0.005540136 * 0.0049259937) / (x0 + -0.42758015)),5,Structural Failure
+500,8,Condition A (Info-Limited),1,0.006484431,0.0,x0,5,Structural Failure
+500,8,Condition A (Info-Limited),3,0.00036304246,1.4413197774195259,x0 * 0.7206234,5,Structural Failure
+500,8,Condition A (Info-Limited),5,6.565961e-05,0.8550179123774504,x0 / (x0 + 1.0099702),1,Exact Symbolic
+500,8,Condition A (Info-Limited),7,6.445226e-05,0.00927958882675314,x0 / ((x0 / 0.94197136) + 0.9886284),2,Structural
+500,8,Condition A (Info-Limited),9,6.4452e-05,2.0170008346166114e-06,(x0 + 2.0858062e-5) / (0.9886674 - (-1.0615114 * x0)),3,Observational
+500,8,Condition A (Info-Limited),11,6.4443666e-05,6.465694518860584e-05,((0.87652093 - (-0.045662552 * x0)) / (0.86524504 + x0)) * x0,3,Observational
+500,8,Condition A (Info-Limited),13,6.327501e-05,0.009150491174734949,(x0 - (-1.9009633e-5 / (0.42057604 - x0))) / (0.9886674 - (-1.0615114 * x0)),5,Structural Failure
+500,9,Condition A (Info-Limited),1,0.00671341,0.0,x0,5,Structural Failure
+500,9,Condition A (Info-Limited),3,0.00034039243,1.490881569844885,x0 * 0.72511613,5,Structural Failure
+500,9,Condition A (Info-Limited),5,0.000112287744,0.554517219181326,x0 / (1.0076888 + x0),1,Exact Symbolic
+500,9,Condition A (Info-Limited),7,0.00011027844,0.00902813965075842,(-1.4447886 / (1.2469047 + x0)) + 1.1621399,3,Observational
+500,9,Condition A (Info-Limited),9,0.00011018046,0.00044443661131908534,((x0 - 0.14750032) / (1.1922923 + x0)) - -0.12619899,3,Observational
+500,9,Condition A (Info-Limited),11,0.00010981078,0.0016804321298149309,((x0 / (x0 - -1.13224)) - (-2.5503718e-5 / x0)) / 0.9164479,5,Structural Failure
+500,9,Condition A (Info-Limited),13,0.00010914839,0.0030251851095048346,((x0 / (x0 - -1.13224)) - (-2.5503718e-5 / (x0 + -0.19284795))) / 0.9164479,5,Structural Failure
+500,9,Condition A (Info-Limited),15,0.00010877362,0.0017197453780080098,((x0 / (x0 - -1.13224)) - (-2.5503718e-5 / ((x0 + -0.035481956) + x0))) / 0.9164479,5,Structural Failure
+500,0,Condition B (Transition),1,0.018272197,0.0,0.31183335,5,Structural Failure
+500,0,Condition B (Transition),3,0.002431761,1.0083824643453139,x0 * 0.5874971,5,Structural Failure
+500,0,Condition B (Transition),5,0.0003959562,0.9075336830770293,x0 / (x0 + 0.9859011),2,Structural
+500,0,Condition B (Transition),7,0.00039216946,0.004804778390351662,0.9589016 + (-0.87235165 / (x0 + 0.90433073)),3,Observational
+500,0,Condition B (Transition),9,0.00039198055,0.00024091054166360595,((x0 / (0.8864929 + x0)) * 0.95821834) + -0.007571427,3,Observational
+500,0,Condition B (Transition),11,0.0003635314,0.037673272788157554,(-4.339285e-5 / (x0 - 0.4029658)) + (x0 / (0.9854436 + x0)),5,Structural Failure
+500,0,Condition B (Transition),13,0.00034806263,0.021741620395135282,x0 / ((x0 + 0.981914) - (-0.0019608615 / ((-0.4085384 + x0) * 1.6221063))),5,Structural Failure
+500,1,Condition B (Transition),1,0.019746212,0.0,0.28598955,5,Structural Failure
+500,1,Condition B (Transition),3,0.0022518458,1.0856057200095544,x0 * 0.5856807,5,Structural Failure
+500,1,Condition B (Transition),5,0.00047323684,0.7799547662280765,x0 / (x0 + 1.0072799),1,Exact Symbolic
+500,1,Condition B (Transition),7,0.00047300212,0.00024805573933904036,0.98994863 + (-0.97826 / (x0 + 0.9867977)),3,Observational
+500,1,Condition B (Transition),9,0.0004713304,0.0017702681109677098,(x0 / (1.0056939 + x0)) - (0.000117395095 / x0),5,Structural Failure
+500,1,Condition B (Transition),11,0.00042383384,0.05310892132887149,(x0 / (x0 + 1.0072799)) - (0.000117362746 / (-0.80045474 + x0)),5,Structural Failure
+500,1,Condition B (Transition),13,0.00042271084,0.0013265698613180046,(x0 / (x0 + 1.0072799)) - ((0.000117362746 * 0.8655183) / (-0.80045474 + x0)),5,Structural Failure
+500,1,Condition B (Transition),15,0.00042212027,0.0006990392389730392,(x0 / ((1.0056939 * 1.0056939) + x0)) - ((0.000117362746 / (-0.80045474 + x0)) / 1.1458507),5,Structural Failure
+500,2,Condition B (Transition),1,0.019995654,0.0,0.2873364,5,Structural Failure
+500,2,Condition B (Transition),3,0.002071972,1.1335070695742553,x0 * 0.58884335,5,Structural Failure
+500,2,Condition B (Transition),5,0.00032016943,0.9337028826749506,x0 / (x0 - -1.0000188),1,Exact Symbolic
+500,2,Condition B (Transition),7,0.0003128536,0.011557487467224905,(-1.1884176 / (x0 - -1.1290965)) - -1.061287,3,Observational
+500,2,Condition B (Transition),9,0.00030585934,0.011305013211274185,(6.478886e-5 / x0) + (x0 / (1.0008726 + x0)),5,Structural Failure
+500,2,Condition B (Transition),11,0.00030093445,0.008116428060687533,(-5.79651e-5 / (x0 - 0.1321682)) + (x0 / (1.0008726 + x0)),5,Structural Failure
+500,2,Condition B (Transition),13,0.00029735264,0.0059868462034952125,(x0 / (x0 - -1.0000188)) + (-0.00048213932 / ((0.88345927 / x0) - x0)),5,Structural Failure
+500,2,Condition B (Transition),15,0.0002875132,0.016825001156187517,(x0 / (x0 + 1.0008726)) + (-5.79651e-5 / ((x0 - (1.0008726 / 1.0265267)) * x0)),5,Structural Failure
+500,3,Condition B (Transition),1,0.020337222,0.0,0.30757535,5,Structural Failure
+500,3,Condition B (Transition),3,0.0021572697,1.121804704380168,x0 * 0.58412045,5,Structural Failure
+500,3,Condition B (Transition),5,0.00041538654,0.8236945824650236,x0 / (x0 + 0.98746645),2,Structural
+500,3,Condition B (Transition),7,0.00041201073,0.004080057856856364,x0 / ((0.962286 * x0) - -1.0113622),2,Structural
+500,3,Condition B (Transition),9,0.00041193818,8.805157614381382e-05,0.0011023434 + ((x0 / 0.95807105) / (x0 + 1.063741)),3,Observational
+500,3,Condition B (Transition),11,0.00040931258,0.003197085559743982,0.012072638 + (x0 / (((x0 + 0.02095745) / x0) + x0)),3,Observational
+500,3,Condition B (Transition),13,0.00040892378,0.00047516835998560793,0.012072638 + (x0 / ((((x0 + 0.02095745) * 1.002286) / x0) + x0)),3,Observational
+500,3,Condition B (Transition),15,0.0004017215,0.00888485962288068,(x0 / (x0 + 1.0034004)) + ((-0.016563017 / ((-0.016563017 - 0.9104656) + x0)) * -0.008420898),5,Structural Failure
+500,4,Condition B (Transition),1,0.020027645,0.0,0.31609812,5,Structural Failure
+500,4,Condition B (Transition),3,0.0022092168,1.1022377527735727,x0 * 0.5750388,5,Structural Failure
+500,4,Condition B (Transition),5,0.0003548976,0.9142820226997855,x0 / (1.0008293 + x0),1,Exact Symbolic
+500,4,Condition B (Transition),7,0.00035359888,0.0018330669118133249,(x0 - -0.003246243) / (1.010255 + x0),3,Observational
+500,4,Condition B (Transition),9,0.00035353928,8.42833883284037e-05,0.002653609 + ((x0 / (x0 + 0.99720466)) * 0.990521),3,Observational
+500,4,Condition B (Transition),11,0.00032742193,0.03837247579125609,(4.6947265e-5 / (x0 + -0.5313451)) + (x0 / (x0 + 1.0008053)),5,Structural Failure
+500,4,Condition B (Transition),13,0.00032718878,0.0003561658956950211,(4.6947265e-5 / (x0 + -0.5313451)) + ((x0 - -0.003246243) / (x0 + 1.0008053)),5,Structural Failure
+500,4,Condition B (Transition),15,0.00032703832,0.00022998130565466302,(4.6947265e-5 / (x0 + -0.5313451)) + (x0 / ((x0 + (1.0082653 - 0.30435327)) - -0.29316506)),5,Structural Failure
+500,5,Condition B (Transition),1,0.020683758,0.0,0.30337992,5,Structural Failure
+500,5,Condition B (Transition),3,0.0019976646,1.1686849781668975,0.5824251 * x0,5,Structural Failure
+500,5,Condition B (Transition),5,0.00040449682,0.7985451011695388,x0 / (0.9962081 + x0),1,Exact Symbolic
+500,5,Condition B (Transition),7,0.00039338728,0.013924651490371094,x0 * (0.850254 - (0.3571522 * x0)),5,Structural Failure
+500,5,Condition B (Transition),9,0.0003778949,0.02008922864940635,0.011788222 + (x0 * (0.8023843 + (-0.31702822 * x0))),3,Observational
+500,5,Condition B (Transition),11,0.00037789476,1.8523672318923932e-07,(((0.80238503 + (-0.3170244 * x0)) * x0) - -0.7250979) - 0.7133112,3,Observational
+500,5,Condition B (Transition),13,0.00037789467,1.1908078675617394e-07,((x0 * (0.8023812 + x0)) + 0.011791664) + (-1.3170325 * (x0 * x0)),3,Observational
+500,5,Condition B (Transition),15,0.00037727208,0.0008244406166699558,((0.8277832 + (-0.1667111 * (x0 + x0))) * x0) - (-0.0021070887 / (0.1252659 + x0)),3,Observational
+500,6,Condition B (Transition),1,0.018094491,0.0,0.29942274,5,Structural Failure
+500,6,Condition B (Transition),3,0.0025097916,0.9877039027471688,x0 / 1.6682729,5,Structural Failure
+500,6,Condition B (Transition),5,0.00035528358,0.9775193566489827,x0 / (x0 + 0.97124106),2,Structural
+500,6,Condition B (Transition),7,0.00035128437,0.005660110548850014,(0.0057672393 + x0) / (x0 + 0.98915446),3,Observational
+500,6,Condition B (Transition),9,0.0003433347,0.011445146632269277,((0.8233314 + (x0 * -0.3493514)) * x0) + 0.018084012,5,Structural Failure
+500,6,Condition B (Transition),11,0.0003405683,0.004045040142025501,(1.4727613e-5 / (x0 - 0.38648993)) + (x0 / (x0 + 0.9712442)),5,Structural Failure
+500,6,Condition B (Transition),13,0.0003314895,0.01350977896499428,(-0.00037986142 * (x0 / (x0 + -0.29542515))) + (x0 / (x0 + 0.9653814)),5,Structural Failure
+500,6,Condition B (Transition),15,0.0003305119,0.0014767351105790466,((-0.00037986142 * (0.27724048 / (-0.29542515 + x0))) + (x0 / (x0 + 0.9653814))) / 1.0022937,5,Structural Failure
+500,7,Condition B (Transition),1,0.018878847,0.0,0.32819816,5,Structural Failure
+500,7,Condition B (Transition),3,0.0019628266,1.1318282558635004,x0 * 0.5692841,5,Structural Failure
+500,7,Condition B (Transition),5,0.00028955773,0.9568930831393866,x0 / (1.0043738 + x0),1,Exact Symbolic
+500,7,Condition B (Transition),7,0.00028649706,0.005313207795791683,(-0.8403302 / (x0 + 0.8851225)) + 0.94126964,3,Observational
+500,7,Condition B (Transition),9,0.00028643018,0.00011673384617533214,((x0 / (x0 + 0.90036434)) * 0.95585626) - 0.0070324885,3,Observational
+500,7,Condition B (Transition),11,0.0002669461,0.03522402063382052,(x0 / (1.0043738 + x0)) - (0.00010787046 / (-0.8555277 + x0)),5,Structural Failure
+500,7,Condition B (Transition),13,0.00026577065,0.0022065232746197685,(x0 / ((x0 * 1.0043738) + 1.0043738)) - (0.00010787046 / (-0.8555277 + x0)),5,Structural Failure
+500,7,Condition B (Transition),15,0.0002654376,0.0006269670014335595,(x0 / (1.0043738 + ((1.0041995 * 1.0041995) * x0))) - (0.00010787046 / (-0.8555277 + x0)),5,Structural Failure
+500,8,Condition B (Transition),1,0.022174265,0.0,0.28535703,5,Structural Failure
+500,8,Condition B (Transition),3,0.002327963,1.1269693729700876,0.5682054 * x0,5,Structural Failure
+500,8,Condition B (Transition),5,0.00026431913,1.087795858195965,x0 / (1.0138781 + x0),2,Structural
+500,8,Condition B (Transition),7,0.000257625,0.012826079825841198,(x0 / (0.932116 + x0)) / 1.0522479,2,Structural
+500,8,Condition B (Transition),9,0.0002576082,3.260659446236242e-05,x0 * ((0.83012414 / (0.83425856 + x0)) + 0.04015448),3,Observational
+500,8,Condition B (Transition),11,0.0002441662,0.02679534253160538,(4.5289427e-5 / (-0.9606324 + x0)) + (x0 / (x0 + 1.0099759)),5,Structural Failure
+500,8,Condition B (Transition),13,0.000243895,0.0005556680758735568,(x0 / (x0 + 1.0099759)) + (3.986309e-5 / ((-0.9606324 + x0) / 1.2288857)),5,Structural Failure
+500,8,Condition B (Transition),15,0.00024382825,0.00013686040273201447,((4.5289427e-5 / ((-0.9606324 + x0) * 0.8173243)) * x0) + (x0 / (x0 + 1.0099759)),5,Structural Failure
+500,9,Condition B (Transition),1,0.020568376,0.0,0.303751,5,Structural Failure
+500,9,Condition B (Transition),3,0.0021055213,1.1395958328452467,x0 * 0.5729167,5,Structural Failure
+500,9,Condition B (Transition),5,0.0004479426,0.7738266323532228,x0 / (x0 - -1.013055),2,Structural
+500,9,Condition B (Transition),7,0.0004403426,0.008556019455181153,(-1.24313 / (x0 - -1.1609118)) - -1.0768038,3,Observational
+500,9,Condition B (Transition),9,0.00044031264,3.4020123483966734e-05,((x0 * 1.0817474) / (x0 - -1.1845086)) + 0.006905995,3,Observational
+500,9,Condition B (Transition),11,0.0004214212,0.021926105724397946,(-0.00011563222 / (x0 - 0.94991106)) + (x0 / (x0 - -1.0188292)),5,Structural Failure
+500,9,Condition B (Transition),13,0.00041351386,0.00947088797785099,(0.00013315157 / ((-0.27284783 / x0) + x0)) + (x0 / (x0 - -1.0187603)),5,Structural Failure
+500,9,Condition B (Transition),15,0.00041232223,0.0014429386671871685,(0.00013315157 / ((-0.27284783 / x0) + x0)) + ((x0 / (x0 - -1.0187603)) * 1.0026547),5,Structural Failure
+500,0,Condition C (Info-Rich),1,0.031513195,0.0,0.46198246,5,Structural Failure
+500,0,Condition C (Info-Rich),3,0.012165022,0.4759207811551273,x0 * 0.4214565,5,Structural Failure
+500,0,Condition C (Info-Rich),5,0.0024714167,0.7968866178660443,x0 / (0.96714824 + x0),2,Structural
+500,0,Condition C (Info-Rich),7,0.0024468203,0.005001102033110962,(x0 / (x0 + 0.8692446)) - 0.024539823,3,Observational
+500,0,Condition C (Info-Rich),9,0.0024433453,0.0007106100016161442,(x0 / ((x0 / 0.9852421) + 0.84724134)) - 0.026148878,3,Observational
+500,0,Condition C (Info-Rich),11,0.0021596411,0.06171303720811299,(x0 / (0.96714824 + x0)) - (0.0010138571 / (x0 - 0.8129087)),5,Structural Failure
+500,0,Condition C (Info-Rich),13,0.0021514986,0.0018887139477485008,(x0 / (0.96714824 + x0)) + (0.0010138571 / ((-1.4982233 / -1.84567) - x0)),5,Structural Failure
+500,0,Condition C (Info-Rich),15,0.002149195,0.0005356345823623649,((x0 / (0.96714824 + x0)) - 0.0017933052) + (0.0010138571 / ((-1.4982233 / -1.84567) - x0)),5,Structural Failure
+500,1,Condition C (Info-Rich),1,0.034400605,0.0,0.4237884,5,Structural Failure
+500,1,Condition C (Info-Rich),3,0.011476674,0.5488787618871238,0.41821715 * x0,5,Structural Failure
+500,1,Condition C (Info-Rich),5,0.00295835,0.6778424735897187,x0 / (x0 - -1.0160433),2,Structural
+500,1,Condition C (Info-Rich),7,0.0029575466,0.00013580359145212254,(x0 / (x0 - -0.99888134)) * 0.99167293,1,Exact Symbolic
+500,1,Condition C (Info-Rich),9,0.0029472148,0.0017497422578221394,(x0 / (1.0117161 + x0)) - (0.000574841 / x0),5,Structural Failure
+500,1,Condition C (Info-Rich),11,0.002650626,0.05303237513280479,(x0 / (1.0117161 + x0)) - (0.000574841 / (x0 - 1.6016041)),5,Structural Failure
+500,1,Condition C (Info-Rich),15,0.0026457717,0.00045826443124207536,((-0.00023861209 * 1.9416436) / ((x0 - 1.6016041) / 1.1535318)) + (x0 / (x0 + 1.0160434)),5,Structural Failure
+500,2,Condition C (Info-Rich),1,0.03434588,0.0,0.42722628,5,Structural Failure
+500,2,Condition C (Info-Rich),3,0.010314819,0.6014502352954707,0.4221161 * x0,5,Structural Failure
+500,2,Condition C (Info-Rich),5,0.0020010136,0.8199638734638957,x0 / (x0 + 1.0009823),1,Exact Symbolic
+500,2,Condition C (Info-Rich),7,0.0019418569,0.015004585973390237,1.0656786 + (-1.2589499 / (1.2122571 + x0)),3,Observational
+500,2,Condition C (Info-Rich),9,0.0019112473,0.007944307330656274,(x0 / (x0 - -1.0034418)) + (0.00032476336 / x0),5,Structural Failure
+500,2,Condition C (Info-Rich),11,0.0018770061,0.009039029053102995,(-0.0007014688 / (x0 + -0.25812066)) + (x0 / (x0 - -0.9894592)),5,Structural Failure
+500,2,Condition C (Info-Rich),13,0.00182283,0.014643884498781175,(-0.0007014688 / (x0 + -0.25812066)) + (0.02376491 + (x0 / (x0 - -1.1104856))),5,Structural Failure
+500,2,Condition C (Info-Rich),15,0.0017927482,0.00832024436618039,(-0.0007014688 / (((x0 - 0.26207286) / 0.14796814) * x0)) + (x0 / (x0 - -1.0022383)),5,Structural Failure
+500,3,Condition C (Info-Rich),1,0.03515391,0.0,0.4546948,5,Structural Failure
+500,3,Condition C (Info-Rich),3,0.010756117,0.5921306168132189,0.4181154 * x0,5,Structural Failure
+500,3,Condition C (Info-Rich),5,0.0026061682,0.7087967980079236,x0 / (0.9751804 + x0),2,Structural
+500,3,Condition C (Info-Rich),7,0.0025727905,0.0064449562303625675,1.0601892 + (-1.1749698 / (x0 - -1.1137941)),3,Observational
+500,3,Condition C (Info-Rich),9,0.0025727227,1.317652824281675e-05,((x0 * 1.0580212) / (1.1263504 + x0)) + 0.0064899125,3,Observational
+500,3,Condition C (Info-Rich),11,0.0024025545,0.0342161040778162,(x0 / (0.9751804 + x0)) - (-0.00029866394 / (1.8752446 - x0)),5,Structural Failure
+500,3,Condition C (Info-Rich),13,0.0023580042,0.009358481512187072,(x0 / (0.9751804 + x0)) - ((-0.00029866394 / (1.8752446 - x0)) * 1.7419503),5,Structural Failure
+500,3,Condition C (Info-Rich),15,0.0023524866,0.0011713434454570428,(x0 / ((0.9751804 + 0.008360221) + x0)) - ((-0.00029866394 / (1.8752446 - x0)) * 1.7419503),5,Structural Failure
+500,4,Condition C (Info-Rich),1,0.03417476,0.0,0.461239,5,Structural Failure
+500,4,Condition C (Info-Rich),3,0.01078262,0.5767758906427893,x0 * 0.4071732,5,Structural Failure
+500,4,Condition C (Info-Rich),5,0.0022182697,0.7906040505269706,x0 / (0.9994002 + x0),1,Exact Symbolic
+500,4,Condition C (Info-Rich),7,0.002207406,0.002454703542779802,(-0.9151766 / (x0 + 0.94322103)) - -0.9722517,3,Observational
+500,4,Condition C (Info-Rich),9,0.0022036536,0.0008506801642738423,x0 / (((-0.023673663 / x0) - -1.0262133) + x0),5,Structural Failure
+500,4,Condition C (Info-Rich),11,0.002116655,0.020139848872027313,x0 / (((-0.00609988 / (x0 - 1.2680284)) - -1.0262133) + x0),5,Structural Failure
+500,4,Condition C (Info-Rich),13,0.0020735692,0.010282819369916416,(x0 / (((-0.00609988 / (x0 - 1.2680284)) - -1.0262133) + x0)) - -0.00609988,5,Structural Failure
+500,4,Condition C (Info-Rich),15,0.0020691536,0.001065869449955682,(x0 / ((((-0.004047712 * x0) / (x0 - 1.2680284)) - -1.0262133) + x0)) - -0.00609988,5,Structural Failure
+500,5,Condition C (Info-Rich),1,0.035784837,0.0,0.44690695,5,Structural Failure
+500,5,Condition C (Info-Rich),3,0.009799756,0.6475833843958332,x0 * 0.4157794,5,Structural Failure
+500,5,Condition C (Info-Rich),5,0.0025316256,0.6767479306787393,x0 / (0.99806935 + x0),1,Exact Symbolic
+500,5,Condition C (Info-Rich),7,0.0024384805,0.018743263316601505,(-1.4200792 / (x0 - -1.2874244)) - -1.1172017,3,Observational
+500,5,Condition C (Info-Rich),9,0.002355299,0.017353708050486746,(x0 * ((-0.1510137 * x0) - -0.6082565)) - -0.045092966,3,Observational
+500,5,Condition C (Info-Rich),11,0.002355298,2.1228731727135676e-07,(x0 * ((-1.1510173 * x0) - (-0.6082639 - x0))) - -0.045092966,3,Observational
+500,5,Condition C (Info-Rich),15,0.0023527334,0.0002723643956223707,(((-0.1510137 * x0) - -0.6082565) * (x0 + (0.007900526 / (x0 / -0.052997064)))) - -0.045092966,5,Structural Failure
+500,6,Condition C (Info-Rich),1,0.030682987,0.0,0.4516438,5,Structural Failure
+500,6,Condition C (Info-Rich),3,0.012714379,0.4404873869374389,x0 * 0.43524504,5,Structural Failure
+500,6,Condition C (Info-Rich),5,0.0022139032,0.8739882230842461,x0 / (x0 - -0.9356591),2,Structural
+500,6,Condition C (Info-Rich),7,0.0021943122,0.004444231328101259,(-1.0598162 / (x0 + 1.0494835)) + 1.0316056,3,Observational
+500,6,Condition C (Info-Rich),9,0.002166405,0.006399768597172667,(((-0.17305002 * x0) - -0.6381297) * x0) + 0.05963558,5,Structural Failure
+500,6,Condition C (Info-Rich),11,0.0021098265,0.01323169754528177,(0.0010856754 / (1.3038881 - x0)) + (x0 / (0.9428899 + x0)),5,Structural Failure
+500,6,Condition C (Info-Rich),13,0.0020772864,0.007771645020942016,(0.0010856754 / (0.9428899 + (x0 * -1.5966805))) + (x0 / (0.9428899 + x0)),5,Structural Failure
+500,6,Condition C (Info-Rich),15,0.0020696325,0.0018456856465515431,((0.0010856754 / 1.1312162) / (0.9428899 + (x0 * -1.5966805))) + (x0 / (0.9428899 + x0)),5,Structural Failure
+500,7,Condition C (Info-Rich),1,0.030555878,0.0,0.47543073,5,Structural Failure
+500,7,Condition C (Info-Rich),3,0.00978063,0.5695765869260012,0.4005604 * x0,5,Structural Failure
+500,7,Condition C (Info-Rich),5,0.001810856,0.8433021187453484,x0 / (x0 + 1.0091567),1,Exact Symbolic
+500,7,Condition C (Info-Rich),7,0.0017925565,0.005078424220603584,(-0.79004955 / (0.81728363 + x0)) - -0.93718314,3,Observational
+500,7,Condition C (Info-Rich),9,0.0017909089,0.00045977843572841514,((x0 + -0.020434344) / (x0 + 0.85728365)) * 0.9503603,3,Observational
+500,7,Condition C (Info-Rich),11,0.0016736669,0.033853144273836754,(-0.0005068915 / (-1.7101278 + x0)) + (x0 / (1.0091567 + x0)),5,Structural Failure
+500,7,Condition C (Info-Rich),13,0.0016689599,0.0014081748854698573,(-0.0005068915 / (-1.7101278 + x0)) + (x0 / ((1.0091567 - -0.0081777945) + x0)),5,Structural Failure
+500,7,Condition C (Info-Rich),15,0.0016634037,0.0016673466091236906,(-0.0005068915 / (-1.7101278 + x0)) + (x0 / ((1.0091567 - (-0.0081777945 * x0)) + x0)),5,Structural Failure
+500,8,Condition C (Info-Rich),1,0.0369213,0.0,0.41882527,5,Structural Failure
+500,8,Condition C (Info-Rich),3,0.011627126,0.5777239019046639,0.3999351 * x0,5,Structural Failure
+500,8,Condition C (Info-Rich),5,0.0016662538,0.9713814716973518,x0 / (1.0263066 + x0),2,Structural
+500,8,Condition C (Info-Rich),7,0.001608905,0.017512024847477783,(-0.8042851 / (0.8621957 + x0)) - -0.9276563,3,Observational
+500,8,Condition C (Info-Rich),9,0.0016086582,7.670401019135018e-05,((x0 / (x0 + 0.8750434)) + -0.003890456) * 0.93579704,3,Observational
+500,8,Condition C (Info-Rich),11,0.0016079044,0.00023434955495643735,((x0 / (x0 + 0.89623487)) * 0.9383404) - (-6.662337e-5 / x0),5,Structural Failure
+500,8,Condition C (Info-Rich),13,0.0015094705,0.03158639458713952,((x0 / (x0 + 0.89623487)) * 0.9383404) - (-6.662337e-5 / (x0 - 0.78497076)),5,Structural Failure
+500,8,Condition C (Info-Rich),15,0.0014871535,0.007447518476312967,((x0 / (x0 + 0.89623487)) * 0.9383404) - (-6.662337e-5 / ((x0 + -0.7884656) * 0.14680937)),5,Structural Failure
+500,9,Condition C (Info-Rich),1,0.03506401,0.0,0.44322136,5,Structural Failure
+500,9,Condition C (Info-Rich),3,0.010366674,0.6092895051984655,0.40481183 * x0,5,Structural Failure
+500,9,Condition C (Info-Rich),5,0.0027922564,0.6558731117088895,x0 / (x0 - -1.0326846),2,Structural
+500,9,Condition C (Info-Rich),7,0.002752279,0.007210359374092386,(-1.3696991 / (1.287303 + x0)) + 1.0865932,3,Observational
+500,9,Condition C (Info-Rich),9,0.002752022,4.669076058644204e-05,0.021238226 + (x0 / ((x0 / 1.0587527) - -1.197309)),3,Observational
+500,9,Condition C (Info-Rich),11,0.0026348876,0.02174769484408531,(x0 / (x0 + 1.0446558)) - (0.000823485 / (x0 + -1.9047594)),5,Structural Failure
+500,9,Condition C (Info-Rich),13,0.0025749593,0.011503398185738192,(x0 / (x0 + 1.0446558)) + ((-0.00073040393 / (1.0446558 - x0)) * 0.3935272),5,Structural Failure
+500,9,Condition C (Info-Rich),15,0.002541123,0.006613809429870214,1.0835698 + (-1.3462955 / (((0.00027858905 / 0.2906905) / (-1.0441983 + x0)) + (1.2625108 + x0))),5,Structural Failure

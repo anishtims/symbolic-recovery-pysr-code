@@ -1,0 +1,364 @@
+
+=== Table 1 and Section 3: analytic quantities ===
+PASS     D_Q, A | paper: 1.03 | recomputed: 1.026628
+PASS     D_L, A | paper: 128.2 | recomputed: 128.169628
+PASS     best-line slope, A | paper: 0.731 | recomputed: 0.731163
+PASS     D_Q, B | paper: 5.03 | recomputed: 5.032842
+PASS     D_L, B | paper: 223.5 | recomputed: 223.517351
+PASS     best-line slope, B | paper: 0.579 | recomputed: 0.579442
+PASS     D_Q, C | paper: 8.91 | recomputed: 8.905608
+PASS     D_L, C | paper: 168.4 | recomputed: 168.36229
+PASS     best-line slope, C | paper: 0.412 | recomputed: 0.41198
+PASS     5% reference level | paper: 5.41 | recomputed: 5.411087
+PASS     sigma at which D_L = 5.41 (X_max=0.5) | paper: 0.049 | recomputed: 0.048669
+PASS     Wilson upper bound for 0/10 | paper: 0.278 | recomputed: 0.277533
+PASS     Wilson lower bound for 10/10 | paper: 0.722 | recomputed: 0.722467
+
+=== Section 5.1: hall of fame and selection rules (A-C) ===
+PASS     rational form in hall of fame, A | paper: 10 | recomputed: 10
+PASS     rational form in hall of fame, B | paper: 10 | recomputed: 10
+PASS     rational form in hall of fame, C | paper: 10 | recomputed: 10
+PASS     score, A: family / exact | paper: 0/0 | recomputed: 0/0
+PASS     score, B: family / exact | paper: 0/0 | recomputed: 0/0
+PASS     score, C: family / exact | paper: 10/4 | recomputed: 10/4
+PASS     accuracy, A: family / exact | paper: 0/0 | recomputed: 0/0
+PASS     accuracy, B: family / exact | paper: 0/0 | recomputed: 0/0
+PASS     accuracy, C: family / exact | paper: 0/0 | recomputed: 0/0
+PASS     best_f1.1, A: family / exact | paper: 8/7 | recomputed: 8/7
+PASS     best_f1.1, B: family / exact | paper: 7/3 | recomputed: 7/3
+PASS     best_f1.1, C: family / exact | paper: 5/3 | recomputed: 5/3
+PASS     best_f5.0, A: family / exact | paper: 1/1 | recomputed: 1/1
+PASS     best_f5.0, B: family / exact | paper: 10/5 | recomputed: 10/5
+PASS     best_f5.0, C: family / exact | paper: 10/4 | recomputed: 10/4
+PASS     best_f1.25, A: family / exact | paper: 10/9 | recomputed: 10/9
+PASS     best_f1.25, B: family / exact | paper: 10/5 | recomputed: 10/5
+PASS     best_f1.25, C: family / exact | paper: 10/4 | recomputed: 10/4
+PASS     best_f1.5, A: family / exact | paper: 10/9 | recomputed: 10/9
+PASS     best_f1.5, B: family / exact | paper: 10/5 | recomputed: 10/5
+PASS     best_f1.5, C: family / exact | paper: 10/4 | recomputed: 10/4
+PASS     best_f2.0, A: family / exact | paper: 10/9 | recomputed: 10/9
+PASS     best_f2.0, B: family / exact | paper: 10/5 | recomputed: 10/5
+PASS     best_f2.0, C: family / exact | paper: 10/4 | recomputed: 10/4
+PASS     best_f3.0, A: family / exact | paper: 10/9 | recomputed: 10/9
+PASS     best_f3.0, B: family / exact | paper: 10/5 | recomputed: 10/5
+PASS     best_f3.0, C: family / exact | paper: 10/4 | recomputed: 10/4
+PASS     score slopes A: min | paper: 0.721 | recomputed: 0.720623
+PASS     score slopes A: max | paper: 0.749 | recomputed: 0.748584
+PASS     score picks are lines through the origin, A | paper: True | recomputed: True
+PASS     score slopes B: min | paper: 0.568 | recomputed: 0.568205
+PASS     score slopes B: max | paper: 0.599 | recomputed: 0.599422
+PASS     score picks are lines through the origin, B | paper: True | recomputed: True
+PASS     accuracy picks: smallest complexity | paper: 13 | recomputed: 13
+PASS     accuracy picks: largest complexity | paper: 15 | recomputed: 15
+PASS     accuracy pick: smallest loss reduction vs the rational form (paper: 3%) | paper: 0.03 | recomputed: 0.031296
+PASS     accuracy pick: largest loss reduction vs the rational form (paper: 13%) | paper: 0.13 | recomputed: 0.130379
+PASS     default rule picks in the rational family (A-C, of 30) | paper: 30 | recomputed: 30
+PASS     median D_KL of score picks, A | paper: 130.0 | recomputed: 130.064653
+PASS     median D_KL of default picks, A | paper: 0.5 | recomputed: 0.503637
+PASS     median D_KL of score picks, B | paper: 225.8 | recomputed: 225.846174
+PASS     median D_KL of default picks, B | paper: 0.55 | recomputed: 0.552272
+PASS     median D_KL of default picks, C | paper: 0.44 | recomputed: 0.436889
+
+=== Section 5.2: why the score rule prefers a line (Table 3 and expected losses) ===
+PASS     ratio L3^2/(L1 L5), A | paper: 0.199 | recomputed: 0.199052
+PASS     variance explained by the best line, A | paper: 0.9717 | recomputed: 0.971703
+PASS     ratio L3^2/(L1 L5), B | paper: 0.6 | recomputed: 0.600085
+PASS     variance explained by the best line, B | paper: 0.9085 | recomputed: 0.908521
+PASS     ratio L3^2/(L1 L5), C | paper: 1.398 | recomputed: 1.398462
+PASS     variance explained by the best line, C | paper: 0.7336 | recomputed: 0.733571
+PASS     median score of the line, A | paper: 1.44 | recomputed: 1.436758
+PASS     median score of the rational form, A | paper: 0.7 | recomputed: 0.697661
+PASS     median L1/L3, A | paper: 17.7 | recomputed: 17.699891
+PASS     median L3/L5, A | paper: 4.0 | recomputed: 4.036427
+PASS     replicates with rational score > line score, A | paper: 0 | recomputed: 0
+PASS     median training MSE/sigma^2, score pick, A | paper: 3.55 | recomputed: 3.550611
+PASS     median training MSE/sigma^2, default pick, A | paper: 0.94 | recomputed: 0.942594
+PASS     median score of the line, B | paper: 1.12 | recomputed: 1.124387
+PASS     median score of the rational form, B | paper: 0.91 | recomputed: 0.910908
+PASS     median L1/L3, B | paper: 9.5 | recomputed: 9.476238
+PASS     median L3/L5, B | paper: 6.2 | recomputed: 6.183216
+PASS     replicates with rational score > line score, B | paper: 0 | recomputed: 0
+PASS     median training MSE/sigma^2, score pick, B | paper: 5.46 | recomputed: 5.458108
+PASS     median training MSE/sigma^2, default pick, B | paper: 0.94 | recomputed: 0.93905
+PASS     median score of the line, C | paper: 0.58 | recomputed: 0.57725
+PASS     median score of the rational form, C | paper: 0.79 | recomputed: 0.793745
+PASS     median L1/L3, C | paper: 3.2 | recomputed: 3.172438
+PASS     median L3/L5, C | paper: 4.9 | recomputed: 4.891556
+PASS     replicates with rational score > line score, C | paper: 10 | recomputed: 10
+PASS     median training MSE/sigma^2, score pick, C | paper: 0.94 | recomputed: 0.937937
+PASS     median training MSE/sigma^2, default pick, C | paper: 0.94 | recomputed: 0.937937
+
+=== Section 5.3: oracle baseline and its agreement with the analytic curve ===
+PASS     oracle MC P(rational | BIC), A | paper: 0.964 | recomputed: 0.964
+PASS     oracle MC P(rational | AIC), A | paper: 0.855 | recomputed: 0.855
+PASS     oracle SD of b-hat, A | paper: 0.0063 | recomputed: 0.006275
+PASS     oracle P(exact within 1%), A | paper: 0.881 | recomputed: 0.881
+PASS     oracle MC P(rational | BIC), B | paper: 0.985 | recomputed: 0.985
+PASS     oracle MC P(rational | AIC), B | paper: 0.956 | recomputed: 0.956
+PASS     oracle SD of b-hat, B | paper: 0.0101 | recomputed: 0.010146
+PASS     oracle P(exact within 1%), B | paper: 0.67 | recomputed: 0.67
+PASS     oracle MC P(rational | BIC), C | paper: 0.994 | recomputed: 0.994
+PASS     oracle MC P(rational | AIC), C | paper: 0.987 | recomputed: 0.987
+PASS     oracle SD of b-hat, C | paper: 0.0223 | recomputed: 0.022255
+PASS     oracle P(exact within 1%), C | paper: 0.354 | recomputed: 0.354
+PASS     BIC picks the rational family on the 30 datasets | paper: 30 | recomputed: 30
+PASS     AIC picks the rational family on the 30 datasets | paper: 28 | recomputed: 28
+PASS     max |oracle MC - Phi(sqrt(D_L/2))| (paper: within 0.07; largest gap 0.065) | paper: 0.065 | recomputed: 0.064965
+PASS     oracle MC at sigma=0.05 | paper: 0.943 | recomputed: 0.943333
+PASS     analytic prediction at sigma=0.05 | paper: 0.945 | recomputed: 0.945318
+PASS     oracle MC at sigma=0.2 | paper: 0.657 | recomputed: 0.656667
+PASS     analytic prediction at sigma=0.2 | paper: 0.656 | recomputed: 0.655519
+PASS     oracle P(line) at sigma = 0.02, 0.05, 0.1, 0.2, 0.4 | paper: 0.000,0.033,0.267,0.327,0.420 | recomputed: 0.000,0.033,0.267,0.327,0.420
+PASS     D_Q below 0.05 for every sigma >= 0.05 (X_max=0.5) | paper: True | recomputed: True
+
+=== Section 5.4: exact recovery and estimator variability ===
+PASS     PySR (default rule) and least squares agree on the exact criterion (of 30) | paper: 30 | recomputed: 30
+PASS     datasets meeting the criterion for both (9+5+4) | paper: 18 | recomputed: 18
+PASS     PySR (default rule) Exact Symbolic, A | paper: 9 | recomputed: 9
+PASS     PySR (default rule) Exact Symbolic, B | paper: 5 | recomputed: 5
+PASS     PySR (default rule) Exact Symbolic, C | paper: 4 | recomputed: 4
+PASS     largest |b_PySR - b_least squares| over the 30 datasets (paper: 1.8e-5) | paper: 1.8e-05 | recomputed: 1.8e-05
+PASS     sigma=0.02: PySR exact count | paper: 11 | recomputed: 11
+PASS     sigma=0.02: least-squares exact count | paper: 11 | recomputed: 11
+PASS     sigma=0.02: same replicates (of 20) | paper: 20 | recomputed: 20
+PASS     C: b min | paper: 0.936 | recomputed: 0.935659
+PASS     C: b max | paper: 1.033 | recomputed: 1.032685
+PASS     C: b mean | paper: 0.9961 | recomputed: 0.996063
+PASS     C: b median | paper: 1.0002 | recomputed: 1.000191
+PASS     C: mean |b-1| | paper: 0.021 | recomputed: 0.020972
+PASS     C: median |b-1| | paper: 0.0204 | recomputed: 0.020431
+
+=== Section 5.5: prediction and extrapolation (needs final_results.csv) ===
+PASS     fixed MLP median interpolation, A | paper: 5.13e-06 | recomputed: 5e-06
+PASS     fixed MLP median extrapolation, A | paper: 0.0334 | recomputed: 0.033439
+PASS     fixed MLP median training MSE/sigma^2, A | paper: 0.85 | recomputed: 0.853305
+PASS     fixed MLP median interpolation, B | paper: 6.96e-05 | recomputed: 7e-05
+PASS     fixed MLP median extrapolation, B | paper: 0.0647 | recomputed: 0.064673
+PASS     fixed MLP median training MSE/sigma^2, B | paper: 0.82 | recomputed: 0.823268
+PASS     fixed MLP median interpolation, C | paper: 0.00818 | recomputed: 0.008177
+PASS     fixed MLP median extrapolation, C | paper: 0.119 | recomputed: 0.119283
+PASS     fixed MLP median training MSE/sigma^2, C | paper: 0.28 | recomputed: 0.281504
+PASS     PySR score median interpolation, A | paper: 0.00026 | recomputed: 0.00026
+PASS     PySR score median extrapolation, A | paper: 0.501 | recomputed: 0.500628
+PASS     PySR score median interpolation, B | paper: 0.00181 | recomputed: 0.001807
+PASS     PySR score median extrapolation, B | paper: 1.83 | recomputed: 1.830499
+PASS     PySR score median interpolation, C | paper: 2.18e-05 | recomputed: 2.2e-05
+PASS     PySR score median extrapolation, C | paper: 5.83e-06 | recomputed: 6e-06
+PASS     original protocol wins (PySR lower interpolation), A | paper: 0 | recomputed: 0
+PASS     original protocol wins (PySR lower extrapolation), A | paper: 0 | recomputed: 0
+PASS     original protocol wins (PySR lower interpolation), B | paper: 0 | recomputed: 0
+PASS     original protocol wins (PySR lower extrapolation), B | paper: 0 | recomputed: 0
+PASS     original protocol wins (PySR lower interpolation), C | paper: 10 | recomputed: 10
+PASS     original protocol wins (PySR lower extrapolation), C | paper: 10 | recomputed: 10
+PASS     score-rule line: interpolation error / sigma^2, A | paper: 2.6 | recomputed: 2.601293
+PASS     score-rule line: extrapolation error / sigma^2 (x1e3), A | paper: 5.0 | recomputed: 5.006283
+PASS     score-rule line: interpolation error / sigma^2, B | paper: 4.5 | recomputed: 4.516923
+PASS     score-rule line: extrapolation error / sigma^2 (x1e3), B | paper: 4.6 | recomputed: 4.576246
+PASS     CV refits converged | paper: 30 | recomputed: 30
+PASS     CV MLP median training MSE/sigma^2, A | paper: 0.9 | recomputed: 0.90083
+PASS     CV MLP median interpolation, A | paper: 3.7e-06 | recomputed: 4e-06
+PASS     CV MLP median extrapolation, A | paper: 0.0209 | recomputed: 0.020871
+PASS     CV MLP median training MSE/sigma^2, B | paper: 0.9 | recomputed: 0.900318
+PASS     CV MLP median interpolation, B | paper: 1.54e-05 | recomputed: 1.5e-05
+PASS     CV MLP median extrapolation, B | paper: 0.0183 | recomputed: 0.018317
+PASS     CV MLP median training MSE/sigma^2, C | paper: 0.91 | recomputed: 0.91392
+PASS     CV MLP median interpolation, C | paper: 9.96e-05 | recomputed: 0.0001
+PASS     CV MLP median extrapolation, C | paper: 0.0148 | recomputed: 0.014763
+PASS     CV-chosen alpha = 0.1 | paper: 23 | recomputed: 23
+PASS     CV-chosen alpha = 0.01 | paper: 5 | recomputed: 5
+PASS     CV-chosen alpha = 1.0 | paper: 1 | recomputed: 1
+PASS     CV-chosen alpha = 0.001 | paper: 1 | recomputed: 1
+PASS     median pysr_best_interp, A | paper: 1.01e-06 | recomputed: 1e-06
+PASS     median pysr_best_interp, B | paper: 4.42e-06 | recomputed: 4e-06
+PASS     median pysr_best_interp, C | paper: 2.18e-05 | recomputed: 2.2e-05
+PASS     median pysr_best_extrap, A | paper: 2.18e-06 | recomputed: 2e-06
+PASS     median pysr_best_extrap, B | paper: 3.31e-06 | recomputed: 3e-06
+PASS     median pysr_best_extrap, C | paper: 5.83e-06 | recomputed: 6e-06
+PASS     median paired ratio PySR/MLP-CV, A interp | paper: 0.24 | recomputed: 0.244363
+PASS     wins (of 10), A interp | paper: 10 | recomputed: 10
+PASS     exact p, A interp | paper: 0.00195 | recomputed: 0.001953
+PASS     Holm-adjusted p (6 tests), A interp | paper: 0.0117 | recomputed: 0.011719
+PASS     median paired ratio PySR/MLP-CV, A extrap | paper: 0.00013 | recomputed: 0.000132
+PASS     wins (of 10), A extrap | paper: 10 | recomputed: 10
+PASS     exact p, A extrap | paper: 0.00195 | recomputed: 0.001953
+PASS     Holm-adjusted p (6 tests), A extrap | paper: 0.0117 | recomputed: 0.011719
+PASS     median paired ratio PySR/MLP-CV, B interp | paper: 0.36 | recomputed: 0.3598
+PASS     wins (of 10), B interp | paper: 10 | recomputed: 10
+PASS     exact p, B interp | paper: 0.00195 | recomputed: 0.001953
+PASS     Holm-adjusted p (6 tests), B interp | paper: 0.0117 | recomputed: 0.011719
+PASS     median paired ratio PySR/MLP-CV, B extrap | paper: 0.00028 | recomputed: 0.000276
+PASS     wins (of 10), B extrap | paper: 10 | recomputed: 10
+PASS     exact p, B extrap | paper: 0.00195 | recomputed: 0.001953
+PASS     Holm-adjusted p (6 tests), B extrap | paper: 0.0117 | recomputed: 0.011719
+PASS     median paired ratio PySR/MLP-CV, C interp | paper: 0.32 | recomputed: 0.318635
+PASS     wins (of 10), C interp | paper: 10 | recomputed: 10
+PASS     exact p, C interp | paper: 0.00195 | recomputed: 0.001953
+PASS     Holm-adjusted p (6 tests), C interp | paper: 0.0117 | recomputed: 0.011719
+PASS     median paired ratio PySR/MLP-CV, C extrap | paper: 0.00047 | recomputed: 0.000466
+PASS     wins (of 10), C extrap | paper: 10 | recomputed: 10
+PASS     exact p, C extrap | paper: 0.00195 | recomputed: 0.001953
+PASS     Holm-adjusted p (6 tests), C extrap | paper: 0.0117 | recomputed: 0.011719
+
+=== Section 5.6: noise sweep ===
+PASS     sigma=0.02: runs | paper: 20 | recomputed: 20
+PASS     sigma=0.02: in hall of fame | paper: 20 | recomputed: 20
+PASS     sigma=0.02: score picks in family | paper: 0 | recomputed: 0
+PASS     sigma=0.02: default picks in family | paper: 20 | recomputed: 20
+PASS     sigma=0.02: oracle (BIC) rational | paper: 20 | recomputed: 20
+PASS     sigma=0.02: default picks Observational | paper: 0 | recomputed: 0
+PASS     sigma=0.02: D_L | paper: 32.0 | recomputed: 32.042407
+PASS     sigma=0.05: runs | paper: 20 | recomputed: 20
+PASS     sigma=0.05: in hall of fame | paper: 13 | recomputed: 13
+PASS     sigma=0.05: score picks in family | paper: 0 | recomputed: 0
+PASS     sigma=0.05: default picks in family | paper: 0 | recomputed: 0
+PASS     sigma=0.05: oracle (BIC) rational | paper: 20 | recomputed: 20
+PASS     sigma=0.05: default picks Observational | paper: 8 | recomputed: 8
+PASS     sigma=0.05: D_L | paper: 5.13 | recomputed: 5.126785
+PASS     sigma=0.1: runs | paper: 20 | recomputed: 20
+PASS     sigma=0.1: in hall of fame | paper: 9 | recomputed: 9
+PASS     sigma=0.1: score picks in family | paper: 0 | recomputed: 0
+PASS     sigma=0.1: default picks in family | paper: 0 | recomputed: 0
+PASS     sigma=0.1: oracle (BIC) rational | paper: 17 | recomputed: 17
+PASS     sigma=0.1: default picks Observational | paper: 19 | recomputed: 19
+PASS     sigma=0.1: D_L | paper: 1.28 | recomputed: 1.281696
+PASS     sigma=0.2: runs | paper: 20 | recomputed: 20
+PASS     sigma=0.2: in hall of fame | paper: 4 | recomputed: 4
+PASS     sigma=0.2: score picks in family | paper: 0 | recomputed: 0
+PASS     sigma=0.2: default picks in family | paper: 0 | recomputed: 0
+PASS     sigma=0.2: oracle (BIC) rational | paper: 15 | recomputed: 15
+PASS     sigma=0.2: default picks Observational | paper: 18 | recomputed: 18
+PASS     sigma=0.2: D_L | paper: 0.32 | recomputed: 0.320424
+PASS     sigma=0.4: runs | paper: 20 | recomputed: 20
+PASS     sigma=0.4: in hall of fame | paper: 1 | recomputed: 1
+PASS     sigma=0.4: score picks in family | paper: 0 | recomputed: 0
+PASS     sigma=0.4: default picks in family | paper: 0 | recomputed: 0
+PASS     sigma=0.4: oracle (BIC) rational | paper: 14 | recomputed: 14
+PASS     sigma=0.4: default picks Observational | paper: 6 | recomputed: 6
+PASS     sigma=0.4: D_L | paper: 0.08 | recomputed: 0.080106
+PASS     default rule in family over the 80 runs at sigma >= 0.05 | paper: 0 | recomputed: 0
+PASS     score rule in family over all 100 runs | paper: 0 | recomputed: 0
+PASS     sigma=0.4: default picks that are Structural Failure | paper: 14 | recomputed: 14
+PASS     likelihood-ratio prediction at sigma=0.05 | paper: 0.945 | recomputed: 0.945318
+PASS     bic-hof counts | paper: 14,10,4,2,0 | recomputed: 14,10,4,2,0
+PASS     threshold counts best_f1.1 | paper: 17,8,2,0,0 | recomputed: 17,8,2,0,0
+PASS     threshold counts best_f1.25 | paper: 20,4,0,0,0 | recomputed: 20,4,0,0,0
+PASS     threshold counts best_f1.5 | paper: 20,0,0,0,0 | recomputed: 20,0,0,0,0
+PASS     threshold counts best_f2 | paper: 6,0,0,0,0 | recomputed: 6,0,0,0,0
+PASS     threshold counts best_f3 | paper: 0,0,0,0,0 | recomputed: 0,0,0,0,0
+PASS     sigma=0.05 rep 0: line loss | paper: 0.00289 | recomputed: 0.002889
+PASS     sigma=0.05 rep 0: lowest loss | paper: 0.00245 | recomputed: 0.002448
+PASS     sigma=0.05 rep 0: ratio | paper: 1.18 | recomputed: 1.180142
+PASS     sigma=0.05 rep 0: rational improves the line's loss by (%) | paper: 14.0 | recomputed: 14.202759
+PASS     sigma=0.05 rep 0: score of the line | paper: 0.49 | recomputed: 0.493584
+PASS     sigma=0.05 rep 0: score of x/(x+b) | paper: 0.08 | recomputed: 0.076592
+PASS     sigma=0.02: median line loss / sigma^2 | paper: 1.59 | recomputed: 1.592888
+PASS     sigma=0.02: median lowest loss / sigma^2 | paper: 0.87 | recomputed: 0.870374
+PASS     sigma=0.02: their ratio (paper: tau >~ 1.8) | paper: 1.8 | recomputed: 1.830119
+
+=== Section 5.6 (continued): displacement test (needs sweep_hof_rows.csv and the data generator) ===
+PASS     sigma=0.05: runs lacking a rational-family expression | paper: 7 | recomputed: 7
+PASS     sigma=0.1: runs lacking a rational-family expression | paper: 11 | recomputed: 11
+PASS     sigma=0.2: runs lacking a rational-family expression | paper: 16 | recomputed: 16
+PASS     sigma=0.4: runs lacking a rational-family expression | paper: 19 | recomputed: 19
+PASS     absent runs (total) | paper: 53 | recomputed: 53
+PASS     absent runs in which a <=5-node expression fits at least as well as x/(x+b) | paper: 53 | recomputed: 53
+PASS     median amount by which x/(x+b) is worse (%) | paper: 1.3 | recomputed: 1.333273
+PASS     largest amount by which x/(x+b) is worse (%) | paper: 3.2 | recomputed: 3.209233
+PASS     near-ties (gap below 0.01%) | paper: 2 | recomputed: 2
+PASS     complexity-5 slot Observational (of 53) | paper: 48 | recomputed: 48
+PASS     complexity-5 slot Structural Failure (of 53) | paper: 5 | recomputed: 5
+
+=== Section 4.5 and Appendix A: MLP rerun, pilot, calibration ===
+PASS     fits changed by the rerun: A, B, C | paper: 1,1,7 | recomputed: 1,1,7
+PASS     fits changed by the rerun (total) | paper: 9 | recomputed: 9
+PASS     median training MSE unchanged by the rerun, A | paper: True | recomputed: True
+PASS     median training MSE unchanged by the rerun, B | paper: True | recomputed: True
+PASS     C: median training MSE/sigma^2 in the first run | paper: 0.46 | recomputed: 0.457746
+PASS     C: median training MSE/sigma^2 after the rerun | paper: 0.28 | recomputed: 0.281504
+PASS     pilot (5000 iterations) expression equals main replicate 0 as a function, A | paper: True | recomputed: True
+PASS     pilot (5000 iterations) expression equals main replicate 0 as a function, B | paper: True | recomputed: True
+PASS     pilot (5000 iterations) expression equals main replicate 0 as a function, C | paper: True | recomputed: True
+PASS     budget run time at 500 and 5000 iterations (min), A | paper: 2.2,22.4 | recomputed: 2.2,22.4
+PASS     selected expression identical at all budgets, A | paper: True | recomputed: True
+PASS     budget run time at 500 and 5000 iterations (min), B | paper: 2.5,24.5 | recomputed: 2.5,24.5
+PASS     selected expression identical at all budgets, B | paper: True | recomputed: True
+PASS     budget run time at 500 and 5000 iterations (min), C | paper: 2.5,20.4 | recomputed: 2.5,20.4
+PASS     selected expression identical at all budgets, C | paper: True | recomputed: True
+PASS     robustness: the two PySR seeds agree to at least 4 significant digits (max relative difference < 1e-4) | paper: True | recomputed: True
+PASS     robustness: runs | paper: 18 | recomputed: 18
+
+=== IEEE manuscript: additional checks ===
+PASS     law family at complexity 5 in every main run | paper: 30 | recomputed: 30
+PASS     complexity-5 law loss / sigma^2, smallest | paper: 0.66 | recomputed: 0.656596
+PASS     complexity-5 law loss / sigma^2, largest | paper: 1.18 | recomputed: 1.18334
+PASS     median line loss / sigma^2 at sigma=0.05 | paper: 1.06 | recomputed: 1.06469
+PASS     median lowest loss / sigma^2 at sigma=0.05 | paper: 0.89 | recomputed: 0.891619
+PASS     runs at sigma>=0.05 with the law present | paper: 27 | recomputed: 27
+PASS     of those, default rule returns the line (complexity 3) | paper: 25 | recomputed: 25
+PASS     sigma=0.4: default-rule Structural Failures | paper: 14 | recomputed: 14
+PASS     sigma=0.4: of those, with a pole inside [0, 0.5] | paper: 13 | recomputed: 13
+PASS     score rule returns the law on distinct Condition C datasets (of 14) | paper: 13 | recomputed: 13
+PASS     oracle MC P(law) at sigma=0.4 | paper: 0.57 | recomputed: 0.573333
+
+=== Noise-aware rules (Table: noise-aware rules, Section V-F) ===
+PASS     x/(1+x) main all: law_in_hof | paper: 30 | recomputed: 30
+PASS     x/(1+x) main all: best | paper: 30 | recomputed: 30
+PASS     x/(1+x) main all: bic_hof | paper: 24 | recomputed: 24
+PASS     x/(1+x) main all: nf_known | paper: 30 | recomputed: 30
+PASS     x/(1+x) main all: bic_known | paper: 24 | recomputed: 24
+PASS     x/(1+x) main all: nf_est | paper: 30 | recomputed: 30
+PASS     x/(1+x) sweep sigma=0.02: law_in_hof | paper: 20 | recomputed: 20
+PASS     x/(1+x) sweep sigma=0.02: best | paper: 20 | recomputed: 20
+PASS     x/(1+x) sweep sigma=0.02: bic_hof | paper: 14 | recomputed: 14
+PASS     x/(1+x) sweep sigma=0.02: nf_known | paper: 20 | recomputed: 20
+PASS     x/(1+x) sweep sigma=0.02: bic_known | paper: 14 | recomputed: 14
+PASS     x/(1+x) sweep sigma=0.02: nf_est | paper: 20 | recomputed: 20
+PASS     x/(1+x) sweep sigma=0.05: law_in_hof | paper: 13 | recomputed: 13
+PASS     x/(1+x) sweep sigma=0.05: best | paper: 0 | recomputed: 0
+PASS     x/(1+x) sweep sigma=0.05: bic_hof | paper: 10 | recomputed: 10
+PASS     x/(1+x) sweep sigma=0.05: nf_known | paper: 1 | recomputed: 1
+PASS     x/(1+x) sweep sigma=0.05: bic_known | paper: 10 | recomputed: 10
+PASS     x/(1+x) sweep sigma=0.05: nf_est | paper: 1 | recomputed: 1
+PASS     x/(1+x) sweep sigma=0.1: law_in_hof | paper: 9 | recomputed: 9
+PASS     x/(1+x) sweep sigma=0.1: best | paper: 0 | recomputed: 0
+PASS     x/(1+x) sweep sigma=0.1: bic_hof | paper: 4 | recomputed: 4
+PASS     x/(1+x) sweep sigma=0.1: nf_known | paper: 0 | recomputed: 0
+PASS     x/(1+x) sweep sigma=0.1: bic_known | paper: 5 | recomputed: 5
+PASS     x/(1+x) sweep sigma=0.1: nf_est | paper: 0 | recomputed: 0
+PASS     x/(1+x) sweep sigma=0.2: law_in_hof | paper: 4 | recomputed: 4
+PASS     x/(1+x) sweep sigma=0.2: best | paper: 0 | recomputed: 0
+PASS     x/(1+x) sweep sigma=0.2: bic_hof | paper: 2 | recomputed: 2
+PASS     x/(1+x) sweep sigma=0.2: nf_known | paper: 0 | recomputed: 0
+PASS     x/(1+x) sweep sigma=0.2: bic_known | paper: 2 | recomputed: 2
+PASS     x/(1+x) sweep sigma=0.2: nf_est | paper: 0 | recomputed: 0
+PASS     x/(1+x) sweep sigma=0.4: law_in_hof | paper: 1 | recomputed: 1
+PASS     x/(1+x) sweep sigma=0.4: best | paper: 0 | recomputed: 0
+PASS     x/(1+x) sweep sigma=0.4: bic_hof | paper: 0 | recomputed: 0
+PASS     x/(1+x) sweep sigma=0.4: nf_known | paper: 0 | recomputed: 0
+PASS     x/(1+x) sweep sigma=0.4: bic_known | paper: 0 | recomputed: 0
+PASS     x/(1+x) sweep sigma=0.4: nf_est | paper: 0 | recomputed: 0
+PASS     hill2 all: law_in_hof | paper: 30 | recomputed: 30
+PASS     hill2 all: best | paper: 30 | recomputed: 30
+PASS     hill2 all: bic_hof | paper: 25 | recomputed: 25
+PASS     hill2 all: nf_known | paper: 29 | recomputed: 29
+PASS     hill2 all: bic_known | paper: 25 | recomputed: 25
+PASS     hill2 all: nf_est | paper: 30 | recomputed: 30
+PASS     velocity all: law_in_hof | paper: 29 | recomputed: 29
+PASS     velocity all: best | paper: 26 | recomputed: 26
+PASS     velocity all: bic_hof | paper: 18 | recomputed: 18
+PASS     velocity all: nf_known | paper: 27 | recomputed: 27
+PASS     velocity all: bic_known | paper: 18 | recomputed: 18
+PASS     velocity all: nf_est | paper: 27 | recomputed: 27
+PASS     sigma=0.05, law present: noise-floor rule picks the line (complexity 3) | paper: 12 | recomputed: 12
+PASS     BIC (sigma known) misses at low noise: smallest complexity chosen | paper: 9 | recomputed: 9
+PASS     BIC (sigma known) misses at low noise: largest complexity chosen | paper: 15 | recomputed: 15
+PASS     noise-floor rule misses the law where the default rule finds it | paper: 1 | recomputed: 1
+PASS     noise-floor rule finds the law where the default rule misses it | paper: 2 | recomputed: 2
+PASS     largest per-condition difference, noise floor sigma known vs estimated | paper: 1 | recomputed: 1
+PASS     sigma_hat / sigma, smallest | paper: 0.79 | recomputed: 0.791309
+PASS     sigma_hat / sigma, largest | paper: 1.1 | recomputed: 1.100407
+PASS     noise floor with sigma 20% too low, Condition A | paper: 2 | recomputed: 2
+PASS     noise floor with sigma 20% too low, Condition B | paper: 2 | recomputed: 2
+PASS     noise floor with sigma 20% too low, Condition C | paper: 2 | recomputed: 2
+
+SUMMARY: 340 PASS, 0 CHECK/ERROR, 0 SKIPPED

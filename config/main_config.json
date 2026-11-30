@@ -1,0 +1,38 @@
+{
+    "niterations": 500,
+    "maxsize": 15,
+    "replicates": 10,
+    "interpolation_points": 2000,
+    "extrapolation_points": 2000,
+
+    "conditions": [
+        {
+            "name": "Condition A (Info-Limited)",
+            "N": 100,
+            "x_max": 0.5,
+            "sigma": 0.01
+        },
+        {
+            "name": "Condition B (Transition)",
+            "N": 100,
+            "x_max": 1.0,
+            "sigma": 0.02
+        },
+        {
+            "name": "Condition C (Info-Rich)",
+            "N": 100,
+            "x_max": 2.0,
+            "sigma": 0.05
+        }
+    ],
+
+    "mlp": {
+        "hidden_layer_sizes": [32, 32],
+        "activation": "tanh",
+        "solver": "lbfgs",
+        "alpha": 0.0001,
+        "max_iter": 50000,
+        "tol": 0.000001,
+        "max_fun": 100000
+    }
+}

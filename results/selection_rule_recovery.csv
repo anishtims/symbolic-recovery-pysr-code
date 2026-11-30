@@ -1,0 +1,25 @@
+condition,rule,n,structural_family,exact,median_complexity
+Condition A (Info-Limited),accuracy,10,0,0,15.0
+Condition A (Info-Limited),best_f1.1,10,8,7,5.0
+Condition A (Info-Limited),best_f1.25,10,10,9,5.0
+Condition A (Info-Limited),best_f1.5,10,10,9,5.0
+Condition A (Info-Limited),best_f2.0,10,10,9,5.0
+Condition A (Info-Limited),best_f3.0,10,10,9,5.0
+Condition A (Info-Limited),best_f5.0,10,1,1,3.0
+Condition A (Info-Limited),score,10,0,0,3.0
+Condition B (Transition),accuracy,10,0,0,15.0
+Condition B (Transition),best_f1.1,10,7,3,5.0
+Condition B (Transition),best_f1.25,10,10,5,5.0
+Condition B (Transition),best_f1.5,10,10,5,5.0
+Condition B (Transition),best_f2.0,10,10,5,5.0
+Condition B (Transition),best_f3.0,10,10,5,5.0
+Condition B (Transition),best_f5.0,10,10,5,5.0
+Condition B (Transition),score,10,0,0,3.0
+Condition C (Info-Rich),accuracy,10,0,0,15.0
+Condition C (Info-Rich),best_f1.1,10,5,3,6.0
+Condition C (Info-Rich),best_f1.25,10,10,4,5.0
+Condition C (Info-Rich),best_f1.5,10,10,4,5.0
+Condition C (Info-Rich),best_f2.0,10,10,4,5.0
+Condition C (Info-Rich),best_f3.0,10,10,4,5.0
+Condition C (Info-Rich),best_f5.0,10,10,4,5.0
+Condition C (Info-Rich),score,10,10,4,5.0
